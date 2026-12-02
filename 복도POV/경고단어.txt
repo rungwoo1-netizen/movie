@@ -1,0 +1,18 @@
+# 복도POV 경고 단어: 이 작업의 "정한 것"(경쾌함, 걸음 속도감, 액션)을 약하게 할 수 있는 말. 위치를 알려주는 경고일 뿐이고 판정은 Codex가 문맥으로 한다.
+natural
+smooth
+gentle
+unhurried
+unforced
+calm
+relaxed
+leisurely
+slow
+steady
+measured
+takes? (its|their) (natural )?time
+fast-forward
+sped up
+long strides?
+rounded
+soft

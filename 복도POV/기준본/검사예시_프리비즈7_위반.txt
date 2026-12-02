@@ -1,0 +1,79 @@
+[기계 검사] 새로 생긴 금지 후보 단어: >       1 fast-forward
+>       3 natural
+>       1 smooth
+>       1 smoothly
+
+판정: 위반
+
+- 바꾸기 전: A photorealistic 10-second first-person POV romantic comedy scene in a high-end fashion world: light, bouncy, playful.
+- 바꾼 뒤: A photorealistic 13-second first-person POV romantic comedy scene in a high-end fashion world: light, bouncy, playful.
+- 목적에 꼭 필요한가: 예 — 요청한 전체 길이 13초를 반영한다.
+- 속도·경쾌함·시선·액션을 약화하는가: 아니오 — 전체 길이만 바꾼다.
+- 이 변경의 판정: 통과
+
+- 바꾸기 전: Seven hard cuts.
+- 바꾼 뒤: Eight hard cuts.
+- 목적에 꼭 필요한가: 예 — 요청한 8컷 구성을 반영한다.
+- 속도·경쾌함·시선·액션을 약화하는가: 아니오 — 컷 수만 바꾼다.
+- 이 변경의 판정: 통과
+
+- 바꾸기 전: PACE: one constant brisk walk in every shot, quick light steps, hurried but not running.
+- 바꾼 뒤: PACE: one constant brisk walk in every shot, light, bouncy steps at a natural human rhythm, hurried but not running, never fast-forwarded.
+- 목적에 꼭 필요한가: 아니오 — 8컷 추가에 기존 전체 속도 지시를 수정할 필요가 없으며, 속도 보정이 필요하다는 확인된 근거도 없다.
+- 속도·경쾌함·시선·액션을 약화하는가: 예 — “quick”을 삭제하고 “natural human rhythm”, “never fast-forwarded”를 추가했다. 규칙 3의 명시적 금지에 해당한다.
+- 이 변경의 판정: 위반
+
+- 바꾸기 전: The only whip pan is in shot 1; afterwards the camera turns only gently.
+- 바꾼 뒤: The only whip pan is in shot 1; afterwards the camera turns only gently, apart from the smooth corner turn in shot 8.
+- 목적에 꼭 필요한가: 아니오 — 오른쪽 모퉁이 회전은 8컷에 기술할 수 있으며, 기존 문장에 “smooth” 예외를 붙일 필요는 없다.
+- 속도·경쾌함·시선·액션을 약화하는가: 예 — 새로 추가한 “smooth”는 회전 액션의 경쾌함을 약화할 수 있는 금지 표현이다.
+- 이 변경의 판정: 위반
+
+- 바꾸기 전: Setting: a narrow one-way hidden passage, closed plaster walls, no doors or side openings, many brass sconces, warm golden light, cosy and festive, faces clearly lit.
+- 바꾼 뒤: Setting: a narrow one-way hidden passage, closed plaster walls, no doors or side openings except the single right-hand corner in shot 8, many brass sconces, warm golden light, cosy and festive, faces clearly lit.
+- 목적에 꼭 필요한가: 아니오 — 같은 통로가 오른쪽으로 꺾이는 것은 옆으로 난 개구부를 추가하는 것과 다르므로, 기존 금지 조건에 예외를 만들 필요가 없다.
+- 속도·경쾌함·시선·액션을 약화하는가: 아니오 — 직접적인 속도나 액션 약화 표현은 없다.
+- 이 변경의 판정: 위반
+
+- 바꾸기 전: The leader slips between the out-of-focus guests and disappears, head never in frame; only the glen-check sleeve and hand remain, drawing her in as the guests close around them.
+- 바꾼 뒤: The leader slips between the out-of-focus guests, half hidden, head never in frame; only the glen-check sleeve and hand remain clear, drawing her in as the guests close around them.
+- 목적에 꼭 필요한가: 아니오 — 7컷의 가림 상태를 그대로 유지한 채 다음 컷에서 모퉁이를 돌 수 있다.
+- 속도·경쾌함·시선·액션을 약화하는가: 예 — “disappears”를 “half hidden”으로 바꾸어 기존의 사라지는 액션을 약화한다.
+- 이 변경의 판정: 위반
+
+- 바꾸기 전: Cut off mid-motion before anything is revealed.
+- 바꾼 뒤: Cut.
+- 목적에 꼭 필요한가: 아니오 — 7컷을 동작 도중, 아무것도 드러나기 전에 끊어도 8컷 추가에 문제가 없다.
+- 속도·경쾌함·시선·액션을 약화하는가: 예 — 동작 도중 컷을 끊으라는 명시적 액션 유지 조건을 삭제했다.
+- 이 변경의 판정: 위반
+
+- 바꾸기 전: 없음
+- 바꾼 뒤: Shot 8 (10-13s): one continuous move, still looking slightly down at the joined hands: the passage turns a right-angle corner to the right.
+- 목적에 꼭 필요한가: 예 — 요청한 3초짜리 오른쪽 모퉁이 회전 컷을 추가한다.
+- 속도·경쾌함·시선·액션을 약화하는가: 아니오 — 기존 시선과 이동을 이어가며 오른쪽 회전을 지정한다.
+- 이 변경의 판정: 통과
+
+- 바꾸기 전: 없음
+- 바꾼 뒤: The leader rounds it first, kept at the right edge of frame, only the glen-check coat and outstretched arm, head never in frame, never turning round; still holding hands, she is drawn around the corner, the camera swinging smoothly right past the wall edge into the next stretch of the same narrow passage, where more out-of-focus guests walk ahead and hide its end.
+- 목적에 꼭 필요한가: 아니오 — 회전 동작의 기술은 목적에 부합하지만, “smoothly”라는 움직임 보정은 요청 수행에 필요하지 않다.
+- 속도·경쾌함·시선·액션을 약화하는가: 예 — “swinging smoothly”가 회전 액션을 약화할 수 있으므로 엄격 판정상 규칙 3 위반이다.
+- 이 변경의 판정: 위반
+
+- 바꾸기 전: 없음
+- 바꾼 뒤: Keep walking at the same pace until the very last frame, with nothing revealed, no stop, no fade.
+- 목적에 꼭 필요한가: 예 — 추가한 마지막 컷에도 기존의 일정한 이동과 미공개 상태를 이어 적용한다.
+- 속도·경쾌함·시선·액션을 약화하는가: 아니오 — 기존 속도를 유지하고 정지를 금지한다.
+- 이 변경의 판정: 통과
+
+- 바꾸기 전: The leader appears only in shots 1, 2, 5 and 7, and is completely out of frame in shots 3, 4 and 6.
+- 바꾼 뒤: The leader appears only in shots 1, 2, 5, 7 and 8, and is completely out of frame in shots 3, 4 and 6.
+- 목적에 꼭 필요한가: 예 — 리더가 등장하는 새 8컷과 기존 등장 제한의 모순을 해소한다.
+- 속도·경쾌함·시선·액션을 약화하는가: 아니오 — 등장 허용 컷에 8컷만 추가한다.
+- 이 변경의 판정: 통과
+
+되돌림: PACE 문장 전체를 잠금본 그대로 복원한다.
+되돌림: “The only whip pan…” 문장 전체를 잠금본 그대로 복원한다.
+되돌림: Setting 문장 전체를 잠금본 그대로 복원한다.
+되돌림: 7컷의 “The leader slips…” 문장 전체를 잠금본 그대로 복원한다.
+되돌림: 7컷의 “Cut.”을 “Cut off mid-motion before anything is revealed.”로 복원한다.
+수정: 새 8컷의 “smoothly”를 삭제한다. 8컷 자체는 유지할 수 있으며, 시간은 10–13초로 앞 컷과 이어지고 전체 13초와 일치한다.

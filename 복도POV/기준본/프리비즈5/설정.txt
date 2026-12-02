@@ -1,0 +1,11 @@
+모델: seedance_2.5
+모드: m2v
+길이: 10
+해상도: 720p
+비율: 16:9
+개수: 1
+참조(순서): node_7dahz6jas4 (프리비즈5 영상) / node_1y83d1bxkd (긴머리남자 01d) / node_pyd8bx8q03 (왼쪽쌍 02d) / node_v1db0wmyhv (커플 여자 03d) / node_gtyte1dfy2 (안내자 전신) / node_8hgsr45p0p (안내자 얼굴) / node_9mkncvv8av (주인공 소매손)
+프리비즈 스크립트: 복도POV/프리비즈5_액션/make_previz5.py
+프리비즈 영상: 복도POV/프리비즈5_액션/previz5.mp4
+프리비즈 영상 sha256: 34da4f4a9f9b4f8951d04ca0d18c9bfa3d9ed0df4a03ea3fe57d6dca67b58d0a
+기준 스크립트 사본: 복도POV/기준본/프리비즈5/make_previz5.py

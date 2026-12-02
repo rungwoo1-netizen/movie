@@ -1,4 +1,5 @@
-*.blend binary
-*.mp4 binary
-*.py text eol=lf
+# 검사 스크립트와 프롬프트는 글자 그대로 비교하므로 줄바꿈을 LF로 고정한다(윈도우 CRLF 방지)
+*.sh text eol=lf
+*.txt text eol=lf
 *.md text eol=lf
+*.py text eol=lf

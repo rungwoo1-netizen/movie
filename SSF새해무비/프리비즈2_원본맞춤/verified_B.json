@@ -1,0 +1,4156 @@
+{
+  "part": "B",
+  "points": [
+    {
+      "shot": "B1",
+      "source": 7.566667,
+      "frame": 1,
+      "point": "hero_머리위",
+      "source_xy": [
+        1240.0,
+        537.0
+      ],
+      "model_xy": [
+        1240.0,
+        537.0
+      ],
+      "raster_xy": [
+        1190.5,
+        540.0
+      ],
+      "error_px": 49.59,
+      "status": "머리 일부가 프레임 밖: 전체 외곽은 추정"
+    },
+    {
+      "shot": "B1",
+      "source": 7.566667,
+      "frame": 1,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        1180.0,
+        1250.0
+      ],
+      "model_xy": [
+        1180.0,
+        1250.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B1",
+      "source": 7.566667,
+      "frame": 1,
+      "point": "건물1_모서리0",
+      "source_xy": [
+        0.0,
+        -200.0
+      ],
+      "model_xy": [
+        0.0,
+        -200.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B1",
+      "source": 7.566667,
+      "frame": 1,
+      "point": "건물1_모서리3",
+      "source_xy": [
+        0.0,
+        720.0
+      ],
+      "model_xy": [
+        0.0,
+        720.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B1",
+      "source": 8.066667,
+      "frame": 13,
+      "point": "hero_머리위",
+      "source_xy": [
+        959.0,
+        47.0
+      ],
+      "model_xy": [
+        959.0,
+        47.0
+      ],
+      "raster_xy": [
+        956.0,
+        48.0
+      ],
+      "error_px": 3.16,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B1",
+      "source": 8.066667,
+      "frame": 13,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        734.0,
+        724.0
+      ],
+      "model_xy": [
+        734.0,
+        724.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B1",
+      "source": 8.566667,
+      "frame": 25,
+      "point": "hero_머리위",
+      "source_xy": [
+        899.0,
+        45.0
+      ],
+      "model_xy": [
+        899.0,
+        45.0
+      ],
+      "raster_xy": [
+        895.5,
+        46.0
+      ],
+      "error_px": 3.64,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B1",
+      "source": 8.566667,
+      "frame": 25,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        731.0,
+        690.0
+      ],
+      "model_xy": [
+        731.0,
+        690.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B1",
+      "source": 9.066667,
+      "frame": 37,
+      "point": "hero_머리위",
+      "source_xy": [
+        916.0,
+        69.0
+      ],
+      "model_xy": [
+        916.0,
+        69.0
+      ],
+      "raster_xy": [
+        912.5,
+        69.0
+      ],
+      "error_px": 3.5,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B1",
+      "source": 9.066667,
+      "frame": 37,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        745.0,
+        695.0
+      ],
+      "model_xy": [
+        745.0,
+        695.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B1",
+      "source": 9.566667,
+      "frame": 49,
+      "point": "hero_머리위",
+      "source_xy": [
+        709.0,
+        151.0
+      ],
+      "model_xy": [
+        709.0,
+        151.0
+      ],
+      "raster_xy": [
+        706.0,
+        151.0
+      ],
+      "error_px": 3.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B1",
+      "source": 9.566667,
+      "frame": 49,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        646.0,
+        656.0
+      ],
+      "model_xy": [
+        646.0,
+        656.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B1",
+      "source": 9.866667,
+      "frame": 56,
+      "point": "hero_머리위",
+      "source_xy": [
+        678.0,
+        124.0
+      ],
+      "model_xy": [
+        678.0,
+        124.0
+      ],
+      "raster_xy": [
+        678.0,
+        124.0
+      ],
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B1",
+      "source": 9.866667,
+      "frame": 56,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        628.0,
+        680.0
+      ],
+      "model_xy": [
+        628.0,
+        680.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B2",
+      "source": 9.883333,
+      "frame": 57,
+      "point": "건물3_모서리0_원본추적",
+      "source_xy": [
+        541.0,
+        157.0
+      ],
+      "model_xy": [
+        541.0,
+        157.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B2",
+      "source": 9.883333,
+      "frame": 57,
+      "point": "건물3_모서리3_원본추적",
+      "source_xy": [
+        541.0,
+        570.0
+      ],
+      "model_xy": [
+        541.0,
+        570.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B2",
+      "source": 9.883333,
+      "frame": 57,
+      "point": "hero_머리위",
+      "source_xy": [
+        610.0,
+        552.0
+      ],
+      "model_xy": [
+        610.0,
+        552.0
+      ],
+      "raster_xy": [
+        609.0,
+        553.0
+      ],
+      "error_px": 1.41,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B2",
+      "source": 9.883333,
+      "frame": 57,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        610.0,
+        585.0
+      ],
+      "model_xy": [
+        610.0,
+        585.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B2",
+      "source": 9.883333,
+      "frame": 57,
+      "point": "건물1_모서리0",
+      "source_xy": [
+        0.0,
+        -20.0
+      ],
+      "model_xy": [
+        0.0,
+        -20.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B2",
+      "source": 9.883333,
+      "frame": 57,
+      "point": "건물1_모서리3",
+      "source_xy": [
+        0.0,
+        720.0
+      ],
+      "model_xy": [
+        0.0,
+        720.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B2",
+      "source": 9.883333,
+      "frame": 57,
+      "point": "건물2_모서리0",
+      "source_xy": [
+        426.0,
+        0.0
+      ],
+      "model_xy": [
+        426.0,
+        0.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B2",
+      "source": 9.883333,
+      "frame": 57,
+      "point": "건물2_모서리3",
+      "source_xy": [
+        426.0,
+        720.0
+      ],
+      "model_xy": [
+        426.0,
+        720.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B2",
+      "source": 9.883333,
+      "frame": 57,
+      "point": "건물3_모서리0",
+      "source_xy": [
+        541.0,
+        157.0
+      ],
+      "model_xy": [
+        541.0,
+        157.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B2",
+      "source": 9.883333,
+      "frame": 57,
+      "point": "건물3_모서리3",
+      "source_xy": [
+        541.0,
+        570.0
+      ],
+      "model_xy": [
+        541.0,
+        570.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B2",
+      "source": 9.883333,
+      "frame": 57,
+      "point": "건물4_모서리0",
+      "source_xy": [
+        1280.0,
+        -100.0
+      ],
+      "model_xy": [
+        1280.0,
+        -100.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B2",
+      "source": 9.883333,
+      "frame": 57,
+      "point": "건물4_모서리3",
+      "source_xy": [
+        1280.0,
+        720.0
+      ],
+      "model_xy": [
+        1280.0,
+        720.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B2",
+      "source": 9.883333,
+      "frame": 57,
+      "point": "건물5_모서리0",
+      "source_xy": [
+        1040.0,
+        -100.0
+      ],
+      "model_xy": [
+        1040.0,
+        -100.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B2",
+      "source": 9.883333,
+      "frame": 57,
+      "point": "건물5_모서리3",
+      "source_xy": [
+        1040.0,
+        720.0
+      ],
+      "model_xy": [
+        1040.0,
+        720.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B2",
+      "source": 9.883333,
+      "frame": 57,
+      "point": "건물6_모서리0",
+      "source_xy": [
+        692.0,
+        198.0
+      ],
+      "model_xy": [
+        692.0,
+        198.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B2",
+      "source": 9.883333,
+      "frame": 57,
+      "point": "건물6_모서리3",
+      "source_xy": [
+        692.0,
+        565.0
+      ],
+      "model_xy": [
+        692.0,
+        565.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B2",
+      "source": 9.883333,
+      "frame": 57,
+      "point": "건물7_모서리0",
+      "source_xy": [
+        579.0,
+        235.0
+      ],
+      "model_xy": [
+        579.0,
+        235.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B2",
+      "source": 9.883333,
+      "frame": 57,
+      "point": "건물7_모서리3",
+      "source_xy": [
+        579.0,
+        530.0
+      ],
+      "model_xy": [
+        579.0,
+        530.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B2",
+      "source": 10.383333,
+      "frame": 69,
+      "point": "건물3_모서리0_원본추적",
+      "source_xy": [
+        540.0,
+        152.0
+      ],
+      "model_xy": [
+        541.04,
+        156.99
+      ],
+      "raster_xy": null,
+      "error_px": 5.09,
+      "status": "추적 근거 약함"
+    },
+    {
+      "shot": "B2",
+      "source": 10.383333,
+      "frame": 69,
+      "point": "건물3_모서리3_원본추적",
+      "source_xy": [
+        540.0,
+        560.0
+      ],
+      "model_xy": [
+        541.04,
+        569.84
+      ],
+      "raster_xy": null,
+      "error_px": 9.89,
+      "status": "추적 근거 약함"
+    },
+    {
+      "shot": "B2",
+      "source": 10.383333,
+      "frame": 69,
+      "point": "hero_머리위",
+      "source_xy": [
+        610.0,
+        550.0
+      ],
+      "model_xy": [
+        610.0,
+        550.0
+      ],
+      "raster_xy": [
+        609.5,
+        551.0
+      ],
+      "error_px": 1.12,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B2",
+      "source": 10.383333,
+      "frame": 69,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        610.0,
+        586.0
+      ],
+      "model_xy": [
+        610.0,
+        586.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.01,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B2",
+      "source": 10.883333,
+      "frame": 81,
+      "point": "건물3_모서리0_원본추적",
+      "source_xy": [
+        540.0,
+        156.0
+      ],
+      "model_xy": [
+        541.07,
+        156.97
+      ],
+      "raster_xy": null,
+      "error_px": 1.45,
+      "status": "추적 근거 약함"
+    },
+    {
+      "shot": "B2",
+      "source": 10.883333,
+      "frame": 81,
+      "point": "건물3_모서리3_원본추적",
+      "source_xy": [
+        540.0,
+        552.0
+      ],
+      "model_xy": [
+        541.07,
+        569.67
+      ],
+      "raster_xy": null,
+      "error_px": 17.71,
+      "status": "추적 근거 약함"
+    },
+    {
+      "shot": "B2",
+      "source": 10.883333,
+      "frame": 81,
+      "point": "hero_머리위",
+      "source_xy": [
+        612.0,
+        549.0
+      ],
+      "model_xy": [
+        612.0,
+        549.0
+      ],
+      "raster_xy": [
+        611.0,
+        550.0
+      ],
+      "error_px": 1.41,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B2",
+      "source": 10.883333,
+      "frame": 81,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        612.0,
+        586.0
+      ],
+      "model_xy": [
+        612.0,
+        586.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B2",
+      "source": 11.183333,
+      "frame": 88,
+      "point": "건물3_모서리0_원본추적",
+      "source_xy": [
+        540.0,
+        152.0
+      ],
+      "model_xy": [
+        541.09,
+        156.96
+      ],
+      "raster_xy": null,
+      "error_px": 5.08,
+      "status": "추적 근거 약함"
+    },
+    {
+      "shot": "B2",
+      "source": 11.183333,
+      "frame": 88,
+      "point": "건물3_모서리3_원본추적",
+      "source_xy": [
+        540.0,
+        544.0
+      ],
+      "model_xy": [
+        541.09,
+        569.58
+      ],
+      "raster_xy": null,
+      "error_px": 25.6,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B2",
+      "source": 11.183333,
+      "frame": 88,
+      "point": "hero_머리위",
+      "source_xy": [
+        614.0,
+        549.0
+      ],
+      "model_xy": [
+        614.0,
+        549.0
+      ],
+      "raster_xy": [
+        613.0,
+        550.0
+      ],
+      "error_px": 1.41,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B2",
+      "source": 11.183333,
+      "frame": 88,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        614.0,
+        586.0
+      ],
+      "model_xy": [
+        614.0,
+        586.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B3",
+      "source": 11.2,
+      "frame": 89,
+      "point": "건물수직모서리1",
+      "source_xy": [
+        478.0,
+        120.0
+      ],
+      "model_xy": [
+        478.0,
+        120.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B3",
+      "source": 11.2,
+      "frame": 89,
+      "point": "hero_머리위",
+      "source_xy": [
+        680.0,
+        110.0
+      ],
+      "model_xy": [
+        680.0,
+        110.0
+      ],
+      "raster_xy": [
+        680.0,
+        110.0
+      ],
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B3",
+      "source": 11.2,
+      "frame": 89,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        662.0,
+        584.0
+      ],
+      "model_xy": [
+        662.0,
+        584.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B3",
+      "source": 11.2,
+      "frame": 89,
+      "point": "건물1_모서리0",
+      "source_xy": [
+        0.0,
+        -60.0
+      ],
+      "model_xy": [
+        0.0,
+        -60.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B3",
+      "source": 11.2,
+      "frame": 89,
+      "point": "건물1_모서리3",
+      "source_xy": [
+        0.0,
+        720.0
+      ],
+      "model_xy": [
+        0.0,
+        720.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B3",
+      "source": 11.2,
+      "frame": 89,
+      "point": "건물2_모서리0",
+      "source_xy": [
+        478.0,
+        0.0
+      ],
+      "model_xy": [
+        478.0,
+        0.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B3",
+      "source": 11.2,
+      "frame": 89,
+      "point": "건물2_모서리3",
+      "source_xy": [
+        478.0,
+        583.0
+      ],
+      "model_xy": [
+        478.0,
+        583.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "가림: 인물 뒤 모서리, 판정 제외"
+    },
+    {
+      "shot": "B3",
+      "source": 11.2,
+      "frame": 89,
+      "point": "건물3_모서리0",
+      "source_xy": [
+        1280.0,
+        -40.0
+      ],
+      "model_xy": [
+        1280.0,
+        -40.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B3",
+      "source": 11.2,
+      "frame": 89,
+      "point": "건물3_모서리3",
+      "source_xy": [
+        1280.0,
+        720.0
+      ],
+      "model_xy": [
+        1280.0,
+        720.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B3",
+      "source": 11.2,
+      "frame": 89,
+      "point": "건물4_모서리0",
+      "source_xy": [
+        820.0,
+        0.0
+      ],
+      "model_xy": [
+        820.0,
+        0.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B3",
+      "source": 11.2,
+      "frame": 89,
+      "point": "건물4_모서리3",
+      "source_xy": [
+        820.0,
+        570.0
+      ],
+      "model_xy": [
+        820.0,
+        570.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "가림: 인물 뒤 모서리, 판정 제외"
+    },
+    {
+      "shot": "B3",
+      "source": 11.2,
+      "frame": 89,
+      "point": "건물5_모서리0",
+      "source_xy": [
+        567.0,
+        0.0
+      ],
+      "model_xy": [
+        567.0,
+        0.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B3",
+      "source": 11.2,
+      "frame": 89,
+      "point": "건물5_모서리3",
+      "source_xy": [
+        567.0,
+        430.0
+      ],
+      "model_xy": [
+        567.0,
+        430.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "가림: 인물 뒤 모서리, 판정 제외"
+    },
+    {
+      "shot": "B3",
+      "source": 11.7,
+      "frame": 101,
+      "point": "건물수직모서리1",
+      "source_xy": [
+        476.0,
+        156.0
+      ],
+      "model_xy": [
+        494.99,
+        120.34
+      ],
+      "raster_xy": null,
+      "error_px": 40.4,
+      "status": "추적 근거 약함 / 어긋남"
+    },
+    {
+      "shot": "B3",
+      "source": 11.7,
+      "frame": 101,
+      "point": "hero_머리위",
+      "source_xy": [
+        680.0,
+        95.0
+      ],
+      "model_xy": [
+        680.0,
+        95.0
+      ],
+      "raster_xy": [
+        680.0,
+        95.0
+      ],
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B3",
+      "source": 11.7,
+      "frame": 101,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        663.0,
+        573.0
+      ],
+      "model_xy": [
+        663.0,
+        573.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B3",
+      "source": 12.2,
+      "frame": 113,
+      "point": "건물수직모서리1",
+      "source_xy": [
+        448.0,
+        140.0
+      ],
+      "model_xy": [
+        511.97,
+        120.66
+      ],
+      "raster_xy": null,
+      "error_px": 66.83,
+      "status": "추적 근거 약함 / 어긋남"
+    },
+    {
+      "shot": "B3",
+      "source": 12.2,
+      "frame": 113,
+      "point": "hero_머리위",
+      "source_xy": [
+        693.0,
+        62.0
+      ],
+      "model_xy": [
+        693.0,
+        62.0
+      ],
+      "raster_xy": [
+        693.0,
+        62.0
+      ],
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B3",
+      "source": 12.2,
+      "frame": 113,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        680.0,
+        562.0
+      ],
+      "model_xy": [
+        680.0,
+        562.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B3",
+      "source": 12.7,
+      "frame": 125,
+      "point": "건물수직모서리1",
+      "source_xy": [
+        452.0,
+        112.0
+      ],
+      "model_xy": [
+        528.96,
+        120.96
+      ],
+      "raster_xy": null,
+      "error_px": 77.48,
+      "status": "추적 근거 약함 / 어긋남"
+    },
+    {
+      "shot": "B3",
+      "source": 12.7,
+      "frame": 125,
+      "point": "hero_머리위",
+      "source_xy": [
+        747.0,
+        83.0
+      ],
+      "model_xy": [
+        747.0,
+        83.0
+      ],
+      "raster_xy": [
+        747.0,
+        83.0
+      ],
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B3",
+      "source": 12.7,
+      "frame": 125,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        718.0,
+        568.0
+      ],
+      "model_xy": [
+        718.0,
+        568.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B3",
+      "source": 12.9,
+      "frame": 129,
+      "point": "건물수직모서리1",
+      "source_xy": [
+        392.0,
+        144.0
+      ],
+      "model_xy": [
+        534.62,
+        121.06
+      ],
+      "raster_xy": null,
+      "error_px": 144.45,
+      "status": "추적 근거 약함 / 어긋남"
+    },
+    {
+      "shot": "B3",
+      "source": 12.9,
+      "frame": 129,
+      "point": "hero_머리위",
+      "source_xy": [
+        748.0,
+        78.0
+      ],
+      "model_xy": [
+        748.0,
+        78.01
+      ],
+      "raster_xy": [
+        748.0,
+        78.0
+      ],
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B3",
+      "source": 12.9,
+      "frame": 129,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        718.0,
+        568.0
+      ],
+      "model_xy": [
+        718.0,
+        568.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B4",
+      "source": 16.8,
+      "frame": 130,
+      "point": "hero_머리위",
+      "source_xy": [
+        704.0,
+        -65.0
+      ],
+      "model_xy": [
+        704.0,
+        -65.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B4",
+      "source": 16.8,
+      "frame": 130,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        701.0,
+        1040.0
+      ],
+      "model_xy": [
+        701.0,
+        1040.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B4",
+      "source": 16.8,
+      "frame": 130,
+      "point": "건물1_모서리0",
+      "source_xy": [
+        0.0,
+        -50.0
+      ],
+      "model_xy": [
+        0.0,
+        -50.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B4",
+      "source": 16.8,
+      "frame": 130,
+      "point": "건물1_모서리3",
+      "source_xy": [
+        0.0,
+        720.0
+      ],
+      "model_xy": [
+        0.0,
+        720.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B4",
+      "source": 16.8,
+      "frame": 130,
+      "point": "건물2_모서리0",
+      "source_xy": [
+        1080.0,
+        -50.0
+      ],
+      "model_xy": [
+        1080.0,
+        -50.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B4",
+      "source": 16.8,
+      "frame": 130,
+      "point": "건물2_모서리3",
+      "source_xy": [
+        1080.0,
+        720.0
+      ],
+      "model_xy": [
+        1080.0,
+        720.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B4",
+      "source": 17.3,
+      "frame": 142,
+      "point": "hero_머리위",
+      "source_xy": [
+        705.0,
+        -89.0
+      ],
+      "model_xy": [
+        705.0,
+        -89.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B4",
+      "source": 17.3,
+      "frame": 142,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        694.0,
+        1010.0
+      ],
+      "model_xy": [
+        694.0,
+        1010.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B4",
+      "source": 17.633333,
+      "frame": 149,
+      "point": "hero_머리위",
+      "source_xy": [
+        706.0,
+        -89.0
+      ],
+      "model_xy": [
+        706.0,
+        -89.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B4",
+      "source": 17.633333,
+      "frame": 149,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        693.0,
+        1010.0
+      ],
+      "model_xy": [
+        693.0,
+        1010.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B5",
+      "source": 17.65,
+      "frame": 150,
+      "point": "hero_머리위",
+      "source_xy": [
+        548.0,
+        45.0
+      ],
+      "model_xy": [
+        548.0,
+        45.0
+      ],
+      "raster_xy": [
+        544.5,
+        45.0
+      ],
+      "error_px": 3.5,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B5",
+      "source": 17.65,
+      "frame": 150,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        510.0,
+        292.0
+      ],
+      "model_xy": [
+        510.0,
+        292.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B5",
+      "source": 17.65,
+      "frame": 150,
+      "point": "child_머리위",
+      "source_xy": [
+        1100.0,
+        288.0
+      ],
+      "model_xy": [
+        1100.0,
+        288.0
+      ],
+      "raster_xy": [
+        1100.0,
+        288.0
+      ],
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B5",
+      "source": 17.65,
+      "frame": 150,
+      "point": "child_몸통중심",
+      "source_xy": [
+        1100.0,
+        398.0
+      ],
+      "model_xy": [
+        1100.0,
+        398.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B5",
+      "source": 17.65,
+      "frame": 150,
+      "point": "건물1_모서리0",
+      "source_xy": [
+        0.0,
+        0.0
+      ],
+      "model_xy": [
+        -0.0,
+        -0.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B5",
+      "source": 17.65,
+      "frame": 150,
+      "point": "건물1_모서리3",
+      "source_xy": [
+        0.0,
+        420.0
+      ],
+      "model_xy": [
+        0.0,
+        420.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B5",
+      "source": 18.15,
+      "frame": 162,
+      "point": "hero_머리위",
+      "source_xy": [
+        532.0,
+        64.0
+      ],
+      "model_xy": [
+        532.0,
+        64.0
+      ],
+      "raster_xy": [
+        517.0,
+        64.0
+      ],
+      "error_px": 15.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B5",
+      "source": 18.15,
+      "frame": 162,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        498.0,
+        315.0
+      ],
+      "model_xy": [
+        498.0,
+        315.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B5",
+      "source": 18.15,
+      "frame": 162,
+      "point": "child_머리위",
+      "source_xy": [
+        822.0,
+        286.0
+      ],
+      "model_xy": [
+        822.0,
+        286.0
+      ],
+      "raster_xy": [
+        822.0,
+        286.0
+      ],
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B5",
+      "source": 18.15,
+      "frame": 162,
+      "point": "child_몸통중심",
+      "source_xy": [
+        825.0,
+        413.0
+      ],
+      "model_xy": [
+        825.0,
+        413.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B5",
+      "source": 18.65,
+      "frame": 174,
+      "point": "hero_머리위",
+      "source_xy": [
+        704.0,
+        100.0
+      ],
+      "model_xy": [
+        704.0,
+        100.0
+      ],
+      "raster_xy": [
+        702.0,
+        100.0
+      ],
+      "error_px": 2.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B5",
+      "source": 18.65,
+      "frame": 174,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        690.0,
+        361.0
+      ],
+      "model_xy": [
+        690.0,
+        361.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B5",
+      "source": 18.65,
+      "frame": 174,
+      "point": "child_머리위",
+      "source_xy": [
+        838.0,
+        317.0
+      ],
+      "model_xy": [
+        839.0,
+        318.0
+      ],
+      "raster_xy": [
+        839.0,
+        318.0
+      ],
+      "error_px": 1.41,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B5",
+      "source": 18.65,
+      "frame": 174,
+      "point": "child_몸통중심",
+      "source_xy": [
+        839.0,
+        464.0
+      ],
+      "model_xy": [
+        840.0,
+        465.0
+      ],
+      "raster_xy": null,
+      "error_px": 1.41,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B5",
+      "source": 18.666667,
+      "frame": 174,
+      "point": "hero_머리위",
+      "source_xy": [
+        704.0,
+        100.0
+      ],
+      "model_xy": [
+        704.0,
+        100.0
+      ],
+      "raster_xy": [
+        702.0,
+        100.0
+      ],
+      "error_px": 2.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B5",
+      "source": 18.666667,
+      "frame": 174,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        690.0,
+        361.0
+      ],
+      "model_xy": [
+        690.0,
+        361.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B5",
+      "source": 18.666667,
+      "frame": 174,
+      "point": "child_머리위",
+      "source_xy": [
+        839.0,
+        318.0
+      ],
+      "model_xy": [
+        839.0,
+        318.0
+      ],
+      "raster_xy": [
+        839.0,
+        318.0
+      ],
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B5",
+      "source": 18.666667,
+      "frame": 174,
+      "point": "child_몸통중심",
+      "source_xy": [
+        840.0,
+        465.0
+      ],
+      "model_xy": [
+        840.0,
+        465.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B6",
+      "source": 18.683333,
+      "frame": 175,
+      "point": "hero_머리위",
+      "source_xy": [
+        600.0,
+        42.0
+      ],
+      "model_xy": [
+        600.0,
+        42.0
+      ],
+      "raster_xy": [
+        600.0,
+        42.0
+      ],
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B6",
+      "source": 18.683333,
+      "frame": 175,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        650.0,
+        950.0
+      ],
+      "model_xy": [
+        650.0,
+        950.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B6",
+      "source": 18.683333,
+      "frame": 175,
+      "point": "건물1_모서리0",
+      "source_xy": [
+        0.0,
+        0.0
+      ],
+      "model_xy": [
+        0.0,
+        0.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B6",
+      "source": 18.683333,
+      "frame": 175,
+      "point": "건물1_모서리3",
+      "source_xy": [
+        0.0,
+        720.0
+      ],
+      "model_xy": [
+        0.0,
+        720.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B6",
+      "source": 19.183333,
+      "frame": 187,
+      "point": "hero_머리위",
+      "source_xy": [
+        723.0,
+        -90.0
+      ],
+      "model_xy": [
+        723.0,
+        -90.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B6",
+      "source": 19.183333,
+      "frame": 187,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        570.0,
+        1000.0
+      ],
+      "model_xy": [
+        570.0,
+        1000.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B6",
+      "source": 19.55,
+      "frame": 195,
+      "point": "hero_머리위",
+      "source_xy": [
+        722.0,
+        -100.0
+      ],
+      "model_xy": [
+        722.0,
+        -100.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B6",
+      "source": 19.55,
+      "frame": 195,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        588.0,
+        1000.0
+      ],
+      "model_xy": [
+        588.0,
+        1000.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B7",
+      "source": 19.566667,
+      "frame": 196,
+      "point": "gift_외곽중심",
+      "source_xy": [
+        671.0,
+        422.0
+      ],
+      "model_xy": [
+        671.0,
+        422.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B7",
+      "source": 19.566667,
+      "frame": 196,
+      "point": "gift_폭",
+      "source_xy": [
+        627
+      ],
+      "model_xy": [
+        627.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B7",
+      "source": 19.566667,
+      "frame": 196,
+      "point": "gift_높이",
+      "source_xy": [
+        361
+      ],
+      "model_xy": [
+        361.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B7",
+      "source": 20.066667,
+      "frame": 208,
+      "point": "gift_외곽중심",
+      "source_xy": [
+        640.0,
+        348.0
+      ],
+      "model_xy": [
+        640.0,
+        348.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B7",
+      "source": 20.066667,
+      "frame": 208,
+      "point": "gift_폭",
+      "source_xy": [
+        655
+      ],
+      "model_xy": [
+        655.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B7",
+      "source": 20.066667,
+      "frame": 208,
+      "point": "gift_높이",
+      "source_xy": [
+        398
+      ],
+      "model_xy": [
+        398.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B7",
+      "source": 20.266667,
+      "frame": 212,
+      "point": "gift_외곽중심",
+      "source_xy": [
+        623.0,
+        343.0
+      ],
+      "model_xy": [
+        623.0,
+        343.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B7",
+      "source": 20.266667,
+      "frame": 212,
+      "point": "gift_폭",
+      "source_xy": [
+        658
+      ],
+      "model_xy": [
+        658.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B7",
+      "source": 20.266667,
+      "frame": 212,
+      "point": "gift_높이",
+      "source_xy": [
+        398
+      ],
+      "model_xy": [
+        398.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B8",
+      "source": 20.283333,
+      "frame": 213,
+      "point": "child_머리위",
+      "source_xy": [
+        764.0,
+        -110.0
+      ],
+      "model_xy": [
+        764.0,
+        -110.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B8",
+      "source": 20.283333,
+      "frame": 213,
+      "point": "child_몸통중심",
+      "source_xy": [
+        750.0,
+        1100.0
+      ],
+      "model_xy": [
+        750.0,
+        1100.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B8",
+      "source": 20.283333,
+      "frame": 213,
+      "point": "건물1_모서리0",
+      "source_xy": [
+        0.0,
+        0.0
+      ],
+      "model_xy": [
+        -0.0,
+        0.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "B8",
+      "source": 20.283333,
+      "frame": 213,
+      "point": "건물1_모서리3",
+      "source_xy": [
+        0.0,
+        720.0
+      ],
+      "model_xy": [
+        -0.0,
+        720.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B8",
+      "source": 20.783333,
+      "frame": 225,
+      "point": "child_머리위",
+      "source_xy": [
+        761.0,
+        -128.0
+      ],
+      "model_xy": [
+        760.98,
+        -128.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.02,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B8",
+      "source": 20.783333,
+      "frame": 225,
+      "point": "child_몸통중심",
+      "source_xy": [
+        698.0,
+        1100.0
+      ],
+      "model_xy": [
+        698.0,
+        1100.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B8",
+      "source": 21.066667,
+      "frame": 231,
+      "point": "child_머리위",
+      "source_xy": [
+        772.0,
+        -129.0
+      ],
+      "model_xy": [
+        771.99,
+        -129.01
+      ],
+      "raster_xy": null,
+      "error_px": 0.02,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "B8",
+      "source": 21.066667,
+      "frame": 231,
+      "point": "child_몸통중심",
+      "source_xy": [
+        710.0,
+        1100.0
+      ],
+      "model_xy": [
+        710.0,
+        1100.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    }
+  ],
+  "checks": [
+    {
+      "item": "B1 hero 키(m)",
+      "expected": 1.68,
+      "actual": 1.68,
+      "pass": true
+    },
+    {
+      "item": "B1 hero 몸통·머리 색",
+      "expected": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "actual": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B1 hero 지정 색 계열",
+      "expected": "hero",
+      "actual": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B1 hero 구성",
+      "expected": "몸통1+머리1+점눈2+직선입1",
+      "actual": 5,
+      "pass": true
+    },
+    {
+      "item": "B1 f1 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B1 f13 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B1 f25 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B1 f37 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B1 f49 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B1 f56 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B1 f1 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "B1 f1 컷별 그림자 방향",
+      "expected": [
+        0.5563486218452454,
+        -0.5059477090835571,
+        0.6591610312461853
+      ],
+      "actual": [
+        0.5563486218452454,
+        -0.5059477090835571,
+        0.6591610312461853
+      ],
+      "pass": true
+    },
+    {
+      "item": "B1 f1 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B1 f28 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "B1 f28 컷별 그림자 방향",
+      "expected": [
+        0.5563486218452454,
+        -0.5059477090835571,
+        0.6591610312461853
+      ],
+      "actual": [
+        0.5563486218452454,
+        -0.5059477090835571,
+        0.6591610312461853
+      ],
+      "pass": true
+    },
+    {
+      "item": "B1 f28 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B1 f56 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "B1 f56 컷별 그림자 방향",
+      "expected": [
+        0.5563486218452454,
+        -0.5059477090835571,
+        0.6591610312461853
+      ],
+      "actual": [
+        0.5563486218452454,
+        -0.5059477090835571,
+        0.6591610312461853
+      ],
+      "pass": true
+    },
+    {
+      "item": "B1 f56 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B2 hero 키(m)",
+      "expected": 1.68,
+      "actual": 1.68,
+      "pass": true
+    },
+    {
+      "item": "B2 hero 몸통·머리 색",
+      "expected": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "actual": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B2 hero 지정 색 계열",
+      "expected": "hero",
+      "actual": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B2 hero 구성",
+      "expected": "몸통1+머리1+점눈2+직선입1",
+      "actual": 5,
+      "pass": true
+    },
+    {
+      "item": "B2 f57 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B2 f69 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B2 f81 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B2 f88 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B2 f57 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "B2 f57 컷별 그림자 방향",
+      "expected": [
+        0.5563485622406006,
+        -0.31810468435287476,
+        0.7676494717597961
+      ],
+      "actual": [
+        0.5563485622406006,
+        -0.31810468435287476,
+        0.7676494717597961
+      ],
+      "pass": true
+    },
+    {
+      "item": "B2 f57 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B2 f72 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "B2 f72 컷별 그림자 방향",
+      "expected": [
+        0.5563485622406006,
+        -0.31810468435287476,
+        0.7676494717597961
+      ],
+      "actual": [
+        0.5563485622406006,
+        -0.31810468435287476,
+        0.7676494717597961
+      ],
+      "pass": true
+    },
+    {
+      "item": "B2 f72 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B2 f88 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "B2 f88 컷별 그림자 방향",
+      "expected": [
+        0.5563485622406006,
+        -0.31810468435287476,
+        0.7676494717597961
+      ],
+      "actual": [
+        0.5563485622406006,
+        -0.31810468435287476,
+        0.7676494717597961
+      ],
+      "pass": true
+    },
+    {
+      "item": "B2 f88 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B3 hero 키(m)",
+      "expected": 1.68,
+      "actual": 1.68,
+      "pass": true
+    },
+    {
+      "item": "B3 hero 몸통·머리 색",
+      "expected": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "actual": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B3 hero 지정 색 계열",
+      "expected": "hero",
+      "actual": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B3 hero 구성",
+      "expected": "몸통1+머리1+점눈2+직선입1",
+      "actual": 5,
+      "pass": true
+    },
+    {
+      "item": "B3 f89 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B3 f101 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B3 f113 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B3 f125 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B3 f129 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B3 f89 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "B3 f89 컷별 그림자 방향",
+      "expected": [
+        0.5563485622406006,
+        -0.4707566797733307,
+        0.6847367882728577
+      ],
+      "actual": [
+        0.5563485622406006,
+        -0.4707566797733307,
+        0.6847367882728577
+      ],
+      "pass": true
+    },
+    {
+      "item": "B3 f89 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B3 f109 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "B3 f109 컷별 그림자 방향",
+      "expected": [
+        0.5563485622406006,
+        -0.4707566797733307,
+        0.6847367882728577
+      ],
+      "actual": [
+        0.5563485622406006,
+        -0.4707566797733307,
+        0.6847367882728577
+      ],
+      "pass": true
+    },
+    {
+      "item": "B3 f109 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B3 f129 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "B3 f129 컷별 그림자 방향",
+      "expected": [
+        0.5563485622406006,
+        -0.4707566797733307,
+        0.6847367882728577
+      ],
+      "actual": [
+        0.5563485622406006,
+        -0.4707566797733307,
+        0.6847367882728577
+      ],
+      "pass": true
+    },
+    {
+      "item": "B3 f129 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B4 hero 키(m)",
+      "expected": 1.68,
+      "actual": 1.68,
+      "pass": true
+    },
+    {
+      "item": "B4 hero 몸통·머리 색",
+      "expected": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "actual": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B4 hero 지정 색 계열",
+      "expected": "hero",
+      "actual": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B4 hero 구성",
+      "expected": "몸통1+머리1+점눈2+직선입1",
+      "actual": 5,
+      "pass": true
+    },
+    {
+      "item": "B4 f130 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B4 f142 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B4 f149 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B4 f130 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "B4 f130 컷별 그림자 방향",
+      "expected": [
+        0.5563485622406006,
+        -0.4707566797733307,
+        0.6847367882728577
+      ],
+      "actual": [
+        0.5563485622406006,
+        -0.4707566797733307,
+        0.6847367882728577
+      ],
+      "pass": true
+    },
+    {
+      "item": "B4 f130 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B4 f139 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "B4 f139 컷별 그림자 방향",
+      "expected": [
+        0.5563485622406006,
+        -0.4707566797733307,
+        0.6847367882728577
+      ],
+      "actual": [
+        0.5563485622406006,
+        -0.4707566797733307,
+        0.6847367882728577
+      ],
+      "pass": true
+    },
+    {
+      "item": "B4 f139 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B4 f149 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "B4 f149 컷별 그림자 방향",
+      "expected": [
+        0.5563485622406006,
+        -0.4707566797733307,
+        0.6847367882728577
+      ],
+      "actual": [
+        0.5563485622406006,
+        -0.4707566797733307,
+        0.6847367882728577
+      ],
+      "pass": true
+    },
+    {
+      "item": "B4 f149 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B5 hero 키(m)",
+      "expected": 1.68,
+      "actual": 1.68,
+      "pass": true
+    },
+    {
+      "item": "B5 hero 몸통·머리 색",
+      "expected": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "actual": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B5 hero 지정 색 계열",
+      "expected": "hero",
+      "actual": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B5 hero 구성",
+      "expected": "몸통1+머리1+점눈2+직선입1",
+      "actual": 5,
+      "pass": true
+    },
+    {
+      "item": "B5 child 키(m)",
+      "expected": 1.1,
+      "actual": 1.1,
+      "pass": true
+    },
+    {
+      "item": "B5 child 몸통·머리 색",
+      "expected": [
+        0.949999988079071,
+        0.6499999761581421,
+        0.014999999664723873,
+        1.0
+      ],
+      "actual": [
+        0.949999988079071,
+        0.6499999761581421,
+        0.014999999664723873,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B5 child 지정 색 계열",
+      "expected": "child",
+      "actual": [
+        0.949999988079071,
+        0.6499999761581421,
+        0.014999999664723873,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B5 child 구성",
+      "expected": "몸통1+머리1+점눈2+직선입1",
+      "actual": 5,
+      "pass": true
+    },
+    {
+      "item": "B5 f150 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B5 f162 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B5 f174 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B5 f174 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B5 f150 아이 수",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B5 f150 컷별 그림자 방향",
+      "expected": [
+        0.5563486218452454,
+        -0.42184507846832275,
+        0.7159071564674377
+      ],
+      "actual": [
+        0.5563486218452454,
+        -0.42184507846832275,
+        0.7159071564674377
+      ],
+      "pass": true
+    },
+    {
+      "item": "B5 f150 child 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B5 f150 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B5 f162 아이 수",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B5 f162 컷별 그림자 방향",
+      "expected": [
+        0.5563486218452454,
+        -0.42184507846832275,
+        0.7159071564674377
+      ],
+      "actual": [
+        0.5563486218452454,
+        -0.42184507846832275,
+        0.7159071564674377
+      ],
+      "pass": true
+    },
+    {
+      "item": "B5 f162 child 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B5 f162 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B5 f174 아이 수",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B5 f174 컷별 그림자 방향",
+      "expected": [
+        0.5563486218452454,
+        -0.42184507846832275,
+        0.7159071564674377
+      ],
+      "actual": [
+        0.5563486218452454,
+        -0.42184507846832275,
+        0.7159071564674377
+      ],
+      "pass": true
+    },
+    {
+      "item": "B5 f174 child 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B5 f174 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B6 hero 키(m)",
+      "expected": 1.68,
+      "actual": 1.68,
+      "pass": true
+    },
+    {
+      "item": "B6 hero 몸통·머리 색",
+      "expected": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "actual": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B6 hero 지정 색 계열",
+      "expected": "hero",
+      "actual": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B6 hero 구성",
+      "expected": "몸통1+머리1+점눈2+직선입1",
+      "actual": 5,
+      "pass": true
+    },
+    {
+      "item": "B6 f175 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B6 f187 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B6 f195 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B6 f175 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "B6 f175 컷별 그림자 방향",
+      "expected": [
+        0.5563486814498901,
+        -0.4092864990234375,
+        0.7231603264808655
+      ],
+      "actual": [
+        0.5563486814498901,
+        -0.4092864990234375,
+        0.7231603264808655
+      ],
+      "pass": true
+    },
+    {
+      "item": "B6 f175 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B6 f185 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "B6 f185 컷별 그림자 방향",
+      "expected": [
+        0.5563486814498901,
+        -0.4092864990234375,
+        0.7231603264808655
+      ],
+      "actual": [
+        0.5563486814498901,
+        -0.4092864990234375,
+        0.7231603264808655
+      ],
+      "pass": true
+    },
+    {
+      "item": "B6 f185 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B6 f195 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "B6 f195 컷별 그림자 방향",
+      "expected": [
+        0.5563486814498901,
+        -0.4092864990234375,
+        0.7231603264808655
+      ],
+      "actual": [
+        0.5563486814498901,
+        -0.4092864990234375,
+        0.7231603264808655
+      ],
+      "pass": true
+    },
+    {
+      "item": "B6 f195 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B7 f196 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B7 f208 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B7 f212 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B7 f196 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "B7 f196 컷별 그림자 방향",
+      "expected": [
+        0.5563486218452454,
+        0.22194232046604156,
+        0.800760805606842
+      ],
+      "actual": [
+        0.5563486218452454,
+        0.22194232046604156,
+        0.800760805606842
+      ],
+      "pass": true
+    },
+    {
+      "item": "B7 f204 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "B7 f204 컷별 그림자 방향",
+      "expected": [
+        0.5563486218452454,
+        0.22194232046604156,
+        0.800760805606842
+      ],
+      "actual": [
+        0.5563486218452454,
+        0.22194232046604156,
+        0.800760805606842
+      ],
+      "pass": true
+    },
+    {
+      "item": "B7 f212 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "B7 f212 컷별 그림자 방향",
+      "expected": [
+        0.5563486218452454,
+        0.22194232046604156,
+        0.800760805606842
+      ],
+      "actual": [
+        0.5563486218452454,
+        0.22194232046604156,
+        0.800760805606842
+      ],
+      "pass": true
+    },
+    {
+      "item": "B8 child 키(m)",
+      "expected": 1.1,
+      "actual": 1.1,
+      "pass": true
+    },
+    {
+      "item": "B8 child 몸통·머리 색",
+      "expected": [
+        0.949999988079071,
+        0.6499999761581421,
+        0.014999999664723873,
+        1.0
+      ],
+      "actual": [
+        0.949999988079071,
+        0.6499999761581421,
+        0.014999999664723873,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B8 child 지정 색 계열",
+      "expected": "child",
+      "actual": [
+        0.949999988079071,
+        0.6499999761581421,
+        0.014999999664723873,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B8 child 구성",
+      "expected": "몸통1+머리1+점눈2+직선입1",
+      "actual": 5,
+      "pass": true
+    },
+    {
+      "item": "B8 f213 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B8 f225 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B8 f231 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B8 f213 아이 수",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B8 f213 컷별 그림자 방향",
+      "expected": [
+        0.5563486218452454,
+        -0.5825080871582031,
+        0.5925881862640381
+      ],
+      "actual": [
+        0.5563486218452454,
+        -0.5825080871582031,
+        0.5925881862640381
+      ],
+      "pass": true
+    },
+    {
+      "item": "B8 f213 child 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B8 f222 아이 수",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B8 f222 컷별 그림자 방향",
+      "expected": [
+        0.5563486218452454,
+        -0.5825080871582031,
+        0.5925881862640381
+      ],
+      "actual": [
+        0.5563486218452454,
+        -0.5825080871582031,
+        0.5925881862640381
+      ],
+      "pass": true
+    },
+    {
+      "item": "B8 f222 child 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "B8 f231 아이 수",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "B8 f231 컷별 그림자 방향",
+      "expected": [
+        0.5563486218452454,
+        -0.5825080871582031,
+        0.5925881862640381
+      ],
+      "actual": [
+        0.5563486218452454,
+        -0.5825080871582031,
+        0.5925881862640381
+      ],
+      "pass": true
+    },
+    {
+      "item": "B8 f231 child 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "카메라 배경 모두 상대경로/외부 파일",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "item": "Workbench",
+      "expected": "BLENDER_WORKBENCH",
+      "actual": "BLENDER_WORKBENCH",
+      "pass": true
+    },
+    {
+      "item": "오브젝트 색",
+      "expected": "OBJECT",
+      "actual": "OBJECT",
+      "pass": true
+    },
+    {
+      "item": "그림자 켬",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "item": "최종 MP4 디코드",
+      "expected": {
+        "frames": 231,
+        "fps": 24.0,
+        "size": [
+          1280,
+          720
+        ]
+      },
+      "actual": {
+        "frames": 231,
+        "fps": 24.0,
+        "size": [
+          1280,
+          720
+        ]
+      },
+      "pass": true
+    },
+    {
+      "item": "H.264 avc1",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    }
+  ],
+  "cameras": [
+    {
+      "shot": "B1",
+      "frame": 1,
+      "source": 7.566666666666666,
+      "location": [
+        0.0,
+        0.0,
+        1.4
+      ],
+      "rotation_deg": [
+        93.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 62.0
+    },
+    {
+      "shot": "B1",
+      "frame": 13,
+      "source": 8.066666666666666,
+      "location": [
+        0.0,
+        0.0,
+        1.4
+      ],
+      "rotation_deg": [
+        93.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 62.0
+    },
+    {
+      "shot": "B1",
+      "frame": 25,
+      "source": 8.566666666666666,
+      "location": [
+        0.0,
+        0.0,
+        1.4
+      ],
+      "rotation_deg": [
+        93.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 62.0
+    },
+    {
+      "shot": "B1",
+      "frame": 37,
+      "source": 9.066666666666666,
+      "location": [
+        0.0,
+        0.0,
+        1.4
+      ],
+      "rotation_deg": [
+        93.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 62.0
+    },
+    {
+      "shot": "B1",
+      "frame": 49,
+      "source": 9.566666666666666,
+      "location": [
+        0.0,
+        0.0,
+        1.4
+      ],
+      "rotation_deg": [
+        93.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 62.0
+    },
+    {
+      "shot": "B1",
+      "frame": 56,
+      "source": 9.866666666666667,
+      "location": [
+        0.0,
+        0.0,
+        1.4
+      ],
+      "rotation_deg": [
+        93.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 62.0
+    },
+    {
+      "shot": "B2",
+      "frame": 57,
+      "source": 9.883333333333333,
+      "location": [
+        0.0,
+        -0.0,
+        5.0
+      ],
+      "rotation_deg": [
+        78.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 32.0
+    },
+    {
+      "shot": "B2",
+      "frame": 69,
+      "source": 10.383333333333333,
+      "location": [
+        0.0,
+        -0.00774,
+        5.0
+      ],
+      "rotation_deg": [
+        78.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 32.0
+    },
+    {
+      "shot": "B2",
+      "frame": 81,
+      "source": 10.883333333333333,
+      "location": [
+        0.0,
+        -0.01548,
+        5.0
+      ],
+      "rotation_deg": [
+        78.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 32.0
+    },
+    {
+      "shot": "B2",
+      "frame": 88,
+      "source": 11.183333333333334,
+      "location": [
+        0.0,
+        -0.02,
+        5.0
+      ],
+      "rotation_deg": [
+        78.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 32.0
+    },
+    {
+      "shot": "B3",
+      "frame": 89,
+      "source": 11.2,
+      "location": [
+        -0.0,
+        -0.0,
+        1.55
+      ],
+      "rotation_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 50.0
+    },
+    {
+      "shot": "B3",
+      "frame": 101,
+      "source": 11.7,
+      "location": [
+        -0.00011,
+        -0.012,
+        1.55
+      ],
+      "rotation_deg": [
+        90.0,
+        -0.0,
+        0.54
+      ],
+      "lens": 50.0
+    },
+    {
+      "shot": "B3",
+      "frame": 113,
+      "source": 12.2,
+      "location": [
+        -0.00045,
+        -0.024,
+        1.55
+      ],
+      "rotation_deg": [
+        90.0,
+        -0.0,
+        1.08
+      ],
+      "lens": 50.0
+    },
+    {
+      "shot": "B3",
+      "frame": 125,
+      "source": 12.7,
+      "location": [
+        -0.00102,
+        -0.036,
+        1.55
+      ],
+      "rotation_deg": [
+        90.0,
+        -0.0,
+        1.62
+      ],
+      "lens": 50.0
+    },
+    {
+      "shot": "B3",
+      "frame": 129,
+      "source": 12.9,
+      "location": [
+        -0.00126,
+        -0.04,
+        1.55
+      ],
+      "rotation_deg": [
+        90.0,
+        -0.0,
+        1.8
+      ],
+      "lens": 50.0
+    },
+    {
+      "shot": "B4",
+      "frame": 130,
+      "source": 16.8,
+      "location": [
+        0.0,
+        0.0,
+        1.5
+      ],
+      "rotation_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 85.0
+    },
+    {
+      "shot": "B4",
+      "frame": 142,
+      "source": 17.3,
+      "location": [
+        0.0,
+        0.0,
+        1.5
+      ],
+      "rotation_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 85.0
+    },
+    {
+      "shot": "B4",
+      "frame": 149,
+      "source": 17.633333333333333,
+      "location": [
+        0.0,
+        0.0,
+        1.5
+      ],
+      "rotation_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 85.0
+    },
+    {
+      "shot": "B5",
+      "frame": 150,
+      "source": 17.65,
+      "location": [
+        0.0,
+        -0.0,
+        1.4
+      ],
+      "rotation_deg": [
+        86.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 45.0
+    },
+    {
+      "shot": "B5",
+      "frame": 162,
+      "source": 18.15,
+      "location": [
+        0.0,
+        -0.015,
+        1.4
+      ],
+      "rotation_deg": [
+        86.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 45.0
+    },
+    {
+      "shot": "B5",
+      "frame": 174,
+      "source": 18.65,
+      "location": [
+        0.0,
+        -0.03,
+        1.4
+      ],
+      "rotation_deg": [
+        86.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 45.0
+    },
+    {
+      "shot": "B5",
+      "frame": 174,
+      "source": 18.666666666666668,
+      "location": [
+        0.0,
+        -0.03,
+        1.4
+      ],
+      "rotation_deg": [
+        86.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 45.0
+    },
+    {
+      "shot": "B6",
+      "frame": 175,
+      "source": 18.683333333333334,
+      "location": [
+        0.0,
+        0.0,
+        1.5
+      ],
+      "rotation_deg": [
+        85.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 72.0
+    },
+    {
+      "shot": "B6",
+      "frame": 187,
+      "source": 19.183333333333334,
+      "location": [
+        0.0,
+        0.0,
+        1.5
+      ],
+      "rotation_deg": [
+        85.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 72.0
+    },
+    {
+      "shot": "B6",
+      "frame": 195,
+      "source": 19.55,
+      "location": [
+        0.0,
+        0.0,
+        1.5
+      ],
+      "rotation_deg": [
+        85.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 72.0
+    },
+    {
+      "shot": "B7",
+      "frame": 196,
+      "source": 19.566666666666666,
+      "location": [
+        0.0,
+        0.0,
+        1.7
+      ],
+      "rotation_deg": [
+        40.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 68.0
+    },
+    {
+      "shot": "B7",
+      "frame": 208,
+      "source": 20.066666666666666,
+      "location": [
+        0.0,
+        0.0,
+        1.7
+      ],
+      "rotation_deg": [
+        40.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 68.0
+    },
+    {
+      "shot": "B7",
+      "frame": 212,
+      "source": 20.266666666666666,
+      "location": [
+        0.0,
+        0.0,
+        1.7
+      ],
+      "rotation_deg": [
+        40.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 68.0
+    },
+    {
+      "shot": "B8",
+      "frame": 213,
+      "source": 20.283333333333335,
+      "location": [
+        0.0,
+        0.0,
+        1.1
+      ],
+      "rotation_deg": [
+        100.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 85.0
+    },
+    {
+      "shot": "B8",
+      "frame": 225,
+      "source": 20.783333333333335,
+      "location": [
+        0.0,
+        0.0,
+        1.1
+      ],
+      "rotation_deg": [
+        100.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 85.0
+    },
+    {
+      "shot": "B8",
+      "frame": 231,
+      "source": 21.066666666666666,
+      "location": [
+        0.0,
+        0.0,
+        1.1
+      ],
+      "rotation_deg": [
+        100.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 85.0
+    }
+  ],
+  "motion": [
+    {
+      "shot": "B7",
+      "object": "B7_gift",
+      "kind": "gift",
+      "changed_frames": [
+        196,
+        212
+      ],
+      "source_cut": [
+        19.566666666666666,
+        20.283333333333335
+      ]
+    }
+  ],
+  "comparison": [
+    {
+      "shot": "B1",
+      "pairs": [
+        [
+          454,
+          1
+        ],
+        [
+          522,
+          28
+        ],
+        [
+          592,
+          56
+        ]
+      ]
+    },
+    {
+      "shot": "B2",
+      "pairs": [
+        [
+          593,
+          57
+        ],
+        [
+          630,
+          72
+        ],
+        [
+          671,
+          88
+        ]
+      ]
+    },
+    {
+      "shot": "B3",
+      "pairs": [
+        [
+          672,
+          89
+        ],
+        [
+          722,
+          109
+        ],
+        [
+          774,
+          129
+        ]
+      ]
+    },
+    {
+      "shot": "B4",
+      "pairs": [
+        [
+          1008,
+          130
+        ],
+        [
+          1030,
+          139
+        ],
+        [
+          1058,
+          149
+        ]
+      ]
+    },
+    {
+      "shot": "B5",
+      "pairs": [
+        [
+          1059,
+          150
+        ],
+        [
+          1089,
+          162
+        ],
+        [
+          1120,
+          174
+        ]
+      ]
+    },
+    {
+      "shot": "B6",
+      "pairs": [
+        [
+          1121,
+          175
+        ],
+        [
+          1146,
+          185
+        ],
+        [
+          1173,
+          195
+        ]
+      ]
+    },
+    {
+      "shot": "B7",
+      "pairs": [
+        [
+          1174,
+          196
+        ],
+        [
+          1194,
+          204
+        ],
+        [
+          1216,
+          212
+        ]
+      ]
+    },
+    {
+      "shot": "B8",
+      "pairs": [
+        [
+          1217,
+          213
+        ],
+        [
+          1240,
+          222
+        ],
+        [
+          1264,
+          231
+        ]
+      ]
+    }
+  ]
+}

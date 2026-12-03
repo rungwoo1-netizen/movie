@@ -1,0 +1,2502 @@
+{
+  "part": "B",
+  "shots": [
+    {
+      "shot": "B1",
+      "source_frames": [
+        454,
+        593
+      ],
+      "source_seconds": [
+        7.566666666666666,
+        9.883333333333333
+      ],
+      "frames": [
+        1,
+        56
+      ],
+      "frames_count": 56,
+      "duration": 2.3333333333333335,
+      "source_duration": 2.316666666666667,
+      "difference": 0.016666666666666607,
+      "samples": [
+        [
+          454,
+          1
+        ],
+        [
+          484,
+          13
+        ],
+        [
+          514,
+          25
+        ],
+        [
+          544,
+          37
+        ],
+        [
+          574,
+          49
+        ],
+        [
+          592,
+          56
+        ]
+      ],
+      "camera_keys": [
+        1,
+        13,
+        25,
+        37,
+        49,
+        56
+      ],
+      "phase": "day",
+      "light_dir": [
+        0.5563486218452454,
+        -0.5059477090835571,
+        0.6591610312461853
+      ]
+    },
+    {
+      "shot": "B2",
+      "source_frames": [
+        593,
+        672
+      ],
+      "source_seconds": [
+        9.883333333333333,
+        11.2
+      ],
+      "frames": [
+        57,
+        88
+      ],
+      "frames_count": 32,
+      "duration": 1.3333333333333333,
+      "source_duration": 1.3166666666666667,
+      "difference": 0.016666666666666607,
+      "samples": [
+        [
+          593,
+          57
+        ],
+        [
+          623,
+          69
+        ],
+        [
+          653,
+          81
+        ],
+        [
+          671,
+          88
+        ]
+      ],
+      "camera_keys": [
+        57,
+        69,
+        81,
+        88
+      ],
+      "phase": "day",
+      "light_dir": [
+        0.5563485622406006,
+        -0.31810468435287476,
+        0.7676494717597961
+      ]
+    },
+    {
+      "shot": "B3",
+      "source_frames": [
+        672,
+        775
+      ],
+      "source_seconds": [
+        11.2,
+        12.916666666666666
+      ],
+      "frames": [
+        89,
+        129
+      ],
+      "frames_count": 41,
+      "duration": 1.7083333333333333,
+      "source_duration": 1.7166666666666666,
+      "difference": -0.008333333333333304,
+      "samples": [
+        [
+          672,
+          89
+        ],
+        [
+          702,
+          101
+        ],
+        [
+          732,
+          113
+        ],
+        [
+          762,
+          125
+        ],
+        [
+          774,
+          129
+        ]
+      ],
+      "camera_keys": [
+        89,
+        101,
+        113,
+        125,
+        129
+      ],
+      "phase": "day",
+      "light_dir": [
+        0.5563485622406006,
+        -0.4707566797733307,
+        0.6847367882728577
+      ]
+    },
+    {
+      "shot": "B4",
+      "source_frames": [
+        1008,
+        1059
+      ],
+      "source_seconds": [
+        16.8,
+        17.65
+      ],
+      "frames": [
+        130,
+        149
+      ],
+      "frames_count": 20,
+      "duration": 0.8333333333333334,
+      "source_duration": 0.85,
+      "difference": -0.016666666666666607,
+      "samples": [
+        [
+          1008,
+          130
+        ],
+        [
+          1038,
+          142
+        ],
+        [
+          1058,
+          149
+        ]
+      ],
+      "camera_keys": [
+        130,
+        142,
+        149
+      ],
+      "phase": "day",
+      "light_dir": [
+        0.5563485622406006,
+        -0.4707566797733307,
+        0.6847367882728577
+      ]
+    },
+    {
+      "shot": "B5",
+      "source_frames": [
+        1059,
+        1121
+      ],
+      "source_seconds": [
+        17.65,
+        18.683333333333334
+      ],
+      "frames": [
+        150,
+        174
+      ],
+      "frames_count": 25,
+      "duration": 1.0416666666666667,
+      "source_duration": 1.0333333333333334,
+      "difference": 0.008333333333333304,
+      "samples": [
+        [
+          1059,
+          150
+        ],
+        [
+          1089,
+          162
+        ],
+        [
+          1119,
+          174
+        ],
+        [
+          1120,
+          174
+        ]
+      ],
+      "camera_keys": [
+        150,
+        162,
+        174
+      ],
+      "phase": "day",
+      "light_dir": [
+        0.5563486218452454,
+        -0.42184507846832275,
+        0.7159071564674377
+      ]
+    },
+    {
+      "shot": "B6",
+      "source_frames": [
+        1121,
+        1174
+      ],
+      "source_seconds": [
+        18.683333333333334,
+        19.566666666666666
+      ],
+      "frames": [
+        175,
+        195
+      ],
+      "frames_count": 21,
+      "duration": 0.875,
+      "source_duration": 0.8833333333333333,
+      "difference": -0.008333333333333304,
+      "samples": [
+        [
+          1121,
+          175
+        ],
+        [
+          1151,
+          187
+        ],
+        [
+          1173,
+          195
+        ]
+      ],
+      "camera_keys": [
+        175,
+        187,
+        195
+      ],
+      "phase": "day",
+      "light_dir": [
+        0.5563486814498901,
+        -0.4092864990234375,
+        0.7231603264808655
+      ]
+    },
+    {
+      "shot": "B7",
+      "source_frames": [
+        1174,
+        1217
+      ],
+      "source_seconds": [
+        19.566666666666666,
+        20.283333333333335
+      ],
+      "frames": [
+        196,
+        212
+      ],
+      "frames_count": 17,
+      "duration": 0.7083333333333334,
+      "source_duration": 0.7166666666666667,
+      "difference": -0.008333333333333304,
+      "samples": [
+        [
+          1174,
+          196
+        ],
+        [
+          1204,
+          208
+        ],
+        [
+          1216,
+          212
+        ]
+      ],
+      "camera_keys": [
+        196,
+        208,
+        212
+      ],
+      "phase": "day",
+      "light_dir": [
+        0.5563486218452454,
+        0.22194232046604156,
+        0.800760805606842
+      ]
+    },
+    {
+      "shot": "B8",
+      "source_frames": [
+        1217,
+        1265
+      ],
+      "source_seconds": [
+        20.283333333333335,
+        21.083333333333332
+      ],
+      "frames": [
+        213,
+        231
+      ],
+      "frames_count": 19,
+      "duration": 0.7916666666666666,
+      "source_duration": 0.8,
+      "difference": -0.008333333333333415,
+      "samples": [
+        [
+          1217,
+          213
+        ],
+        [
+          1247,
+          225
+        ],
+        [
+          1264,
+          231
+        ]
+      ],
+      "camera_keys": [
+        213,
+        225,
+        231
+      ],
+      "phase": "day",
+      "light_dir": [
+        0.5563486218452454,
+        -0.5825080871582031,
+        0.5925881862640381
+      ]
+    }
+  ],
+  "people": [
+    {
+      "shot": "B1",
+      "role": "hero",
+      "height": 1.68,
+      "color": [
+        0.8,
+        0.035,
+        0.025,
+        1
+      ],
+      "body_head_meshes": 2,
+      "face_meshes": 3,
+      "limbs": 0
+    },
+    {
+      "shot": "B2",
+      "role": "hero",
+      "height": 1.68,
+      "color": [
+        0.8,
+        0.035,
+        0.025,
+        1
+      ],
+      "body_head_meshes": 2,
+      "face_meshes": 3,
+      "limbs": 0
+    },
+    {
+      "shot": "B3",
+      "role": "hero",
+      "height": 1.68,
+      "color": [
+        0.8,
+        0.035,
+        0.025,
+        1
+      ],
+      "body_head_meshes": 2,
+      "face_meshes": 3,
+      "limbs": 0
+    },
+    {
+      "shot": "B4",
+      "role": "hero",
+      "height": 1.68,
+      "color": [
+        0.8,
+        0.035,
+        0.025,
+        1
+      ],
+      "body_head_meshes": 2,
+      "face_meshes": 3,
+      "limbs": 0
+    },
+    {
+      "shot": "B5",
+      "role": "hero",
+      "height": 1.68,
+      "color": [
+        0.8,
+        0.035,
+        0.025,
+        1
+      ],
+      "body_head_meshes": 2,
+      "face_meshes": 3,
+      "limbs": 0
+    },
+    {
+      "shot": "B5",
+      "role": "child",
+      "height": 1.1,
+      "color": [
+        0.95,
+        0.65,
+        0.015,
+        1
+      ],
+      "body_head_meshes": 2,
+      "face_meshes": 3,
+      "limbs": 0
+    },
+    {
+      "shot": "B6",
+      "role": "hero",
+      "height": 1.68,
+      "color": [
+        0.8,
+        0.035,
+        0.025,
+        1
+      ],
+      "body_head_meshes": 2,
+      "face_meshes": 3,
+      "limbs": 0
+    },
+    {
+      "shot": "B8",
+      "role": "child",
+      "height": 1.1,
+      "color": [
+        0.95,
+        0.65,
+        0.015,
+        1
+      ],
+      "body_head_meshes": 2,
+      "face_meshes": 3,
+      "limbs": 0
+    }
+  ],
+  "events": [
+    {
+      "shot": "B7",
+      "event": "gift",
+      "source_interval": [
+        19.566666666666666,
+        20.266666666666666
+      ],
+      "render_frames": [
+        196,
+        212
+      ]
+    }
+  ],
+  "landmarks": [
+    {
+      "shot": "B1",
+      "frame": 1,
+      "source": 7.566666666666666,
+      "label": "hero_머리위",
+      "source_xy": [
+        1240,
+        537
+      ],
+      "render_xy": [
+        1240.0,
+        537.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B1",
+      "frame": 1,
+      "source": 7.566666666666666,
+      "label": "hero_몸통중심",
+      "source_xy": [
+        1180,
+        1250
+      ],
+      "render_xy": [
+        1180.0,
+        1250.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B1",
+      "frame": 13,
+      "source": 8.066666666666666,
+      "label": "hero_머리위",
+      "source_xy": [
+        959,
+        47
+      ],
+      "render_xy": [
+        959.0,
+        47.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B1",
+      "frame": 13,
+      "source": 8.066666666666666,
+      "label": "hero_몸통중심",
+      "source_xy": [
+        734,
+        724
+      ],
+      "render_xy": [
+        734.0,
+        724.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B1",
+      "frame": 25,
+      "source": 8.566666666666666,
+      "label": "hero_머리위",
+      "source_xy": [
+        899,
+        45
+      ],
+      "render_xy": [
+        899.0,
+        45.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B1",
+      "frame": 25,
+      "source": 8.566666666666666,
+      "label": "hero_몸통중심",
+      "source_xy": [
+        731,
+        690
+      ],
+      "render_xy": [
+        731.0,
+        690.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B1",
+      "frame": 37,
+      "source": 9.066666666666666,
+      "label": "hero_머리위",
+      "source_xy": [
+        916,
+        69
+      ],
+      "render_xy": [
+        916.0,
+        69.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B1",
+      "frame": 37,
+      "source": 9.066666666666666,
+      "label": "hero_몸통중심",
+      "source_xy": [
+        745,
+        695
+      ],
+      "render_xy": [
+        745.0,
+        695.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B1",
+      "frame": 49,
+      "source": 9.566666666666666,
+      "label": "hero_머리위",
+      "source_xy": [
+        709,
+        151
+      ],
+      "render_xy": [
+        709.0,
+        151.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B1",
+      "frame": 49,
+      "source": 9.566666666666666,
+      "label": "hero_몸통중심",
+      "source_xy": [
+        646,
+        656
+      ],
+      "render_xy": [
+        646.0,
+        656.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B1",
+      "frame": 56,
+      "source": 9.866666666666667,
+      "label": "hero_머리위",
+      "source_xy": [
+        678,
+        124
+      ],
+      "render_xy": [
+        678.0,
+        124.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B1",
+      "frame": 56,
+      "source": 9.866666666666667,
+      "label": "hero_몸통중심",
+      "source_xy": [
+        628,
+        680
+      ],
+      "render_xy": [
+        628.0,
+        680.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B1",
+      "frame": 1,
+      "source": 7.566666666666666,
+      "label": "건물1_모서리0",
+      "source_xy": [
+        0.0,
+        -200.0
+      ],
+      "render_xy": [
+        0.0,
+        -200.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B1",
+      "frame": 1,
+      "source": 7.566666666666666,
+      "label": "건물1_모서리3",
+      "source_xy": [
+        0.0,
+        720.0
+      ],
+      "render_xy": [
+        0.0,
+        720.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B2",
+      "frame": 57,
+      "source": 9.883333333333333,
+      "label": "hero_머리위",
+      "source_xy": [
+        610,
+        552
+      ],
+      "render_xy": [
+        610.0,
+        552.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B2",
+      "frame": 57,
+      "source": 9.883333333333333,
+      "label": "hero_몸통중심",
+      "source_xy": [
+        610,
+        585
+      ],
+      "render_xy": [
+        610.0,
+        585.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B2",
+      "frame": 69,
+      "source": 10.383333333333333,
+      "label": "hero_머리위",
+      "source_xy": [
+        610,
+        550
+      ],
+      "render_xy": [
+        610.0,
+        550.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B2",
+      "frame": 69,
+      "source": 10.383333333333333,
+      "label": "hero_몸통중심",
+      "source_xy": [
+        610,
+        586
+      ],
+      "render_xy": [
+        610.0,
+        586.0
+      ],
+      "distance": 0.01,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B2",
+      "frame": 81,
+      "source": 10.883333333333333,
+      "label": "hero_머리위",
+      "source_xy": [
+        612,
+        549
+      ],
+      "render_xy": [
+        612.0,
+        549.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B2",
+      "frame": 81,
+      "source": 10.883333333333333,
+      "label": "hero_몸통중심",
+      "source_xy": [
+        612,
+        586
+      ],
+      "render_xy": [
+        612.0,
+        586.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B2",
+      "frame": 88,
+      "source": 11.183333333333334,
+      "label": "hero_머리위",
+      "source_xy": [
+        614,
+        549
+      ],
+      "render_xy": [
+        614.0,
+        549.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B2",
+      "frame": 88,
+      "source": 11.183333333333334,
+      "label": "hero_몸통중심",
+      "source_xy": [
+        614,
+        586
+      ],
+      "render_xy": [
+        614.0,
+        586.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B2",
+      "frame": 57,
+      "source": 9.883333333333333,
+      "label": "건물1_모서리0",
+      "source_xy": [
+        0.0,
+        -20.0
+      ],
+      "render_xy": [
+        0.0,
+        -20.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B2",
+      "frame": 57,
+      "source": 9.883333333333333,
+      "label": "건물1_모서리3",
+      "source_xy": [
+        0.0,
+        720.0
+      ],
+      "render_xy": [
+        0.0,
+        720.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B2",
+      "frame": 57,
+      "source": 9.883333333333333,
+      "label": "건물2_모서리0",
+      "source_xy": [
+        426.0,
+        0.0
+      ],
+      "render_xy": [
+        426.0,
+        0.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B2",
+      "frame": 57,
+      "source": 9.883333333333333,
+      "label": "건물2_모서리3",
+      "source_xy": [
+        426.0,
+        720.0
+      ],
+      "render_xy": [
+        426.0,
+        720.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B2",
+      "frame": 57,
+      "source": 9.883333333333333,
+      "label": "건물3_모서리0",
+      "source_xy": [
+        541.0,
+        157.0
+      ],
+      "render_xy": [
+        541.0,
+        157.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B2",
+      "frame": 57,
+      "source": 9.883333333333333,
+      "label": "건물3_모서리3",
+      "source_xy": [
+        541.0,
+        570.0
+      ],
+      "render_xy": [
+        541.0,
+        570.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B2",
+      "frame": 57,
+      "source": 9.883333333333333,
+      "label": "건물4_모서리0",
+      "source_xy": [
+        1280.0,
+        -100.0
+      ],
+      "render_xy": [
+        1280.0,
+        -100.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B2",
+      "frame": 57,
+      "source": 9.883333333333333,
+      "label": "건물4_모서리3",
+      "source_xy": [
+        1280.0,
+        720.0
+      ],
+      "render_xy": [
+        1280.0,
+        720.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B2",
+      "frame": 57,
+      "source": 9.883333333333333,
+      "label": "건물5_모서리0",
+      "source_xy": [
+        1040.0,
+        -100.0
+      ],
+      "render_xy": [
+        1040.0,
+        -100.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B2",
+      "frame": 57,
+      "source": 9.883333333333333,
+      "label": "건물5_모서리3",
+      "source_xy": [
+        1040.0,
+        720.0
+      ],
+      "render_xy": [
+        1040.0,
+        720.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B2",
+      "frame": 57,
+      "source": 9.883333333333333,
+      "label": "건물6_모서리0",
+      "source_xy": [
+        692.0,
+        198.0
+      ],
+      "render_xy": [
+        692.0,
+        198.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B2",
+      "frame": 57,
+      "source": 9.883333333333333,
+      "label": "건물6_모서리3",
+      "source_xy": [
+        692.0,
+        565.0
+      ],
+      "render_xy": [
+        692.0,
+        565.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B2",
+      "frame": 57,
+      "source": 9.883333333333333,
+      "label": "건물7_모서리0",
+      "source_xy": [
+        579.0,
+        235.0
+      ],
+      "render_xy": [
+        579.0,
+        235.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B2",
+      "frame": 57,
+      "source": 9.883333333333333,
+      "label": "건물7_모서리3",
+      "source_xy": [
+        579.0,
+        530.0
+      ],
+      "render_xy": [
+        579.0,
+        530.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B3",
+      "frame": 89,
+      "source": 11.2,
+      "label": "hero_머리위",
+      "source_xy": [
+        680,
+        110
+      ],
+      "render_xy": [
+        680.0,
+        110.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B3",
+      "frame": 89,
+      "source": 11.2,
+      "label": "hero_몸통중심",
+      "source_xy": [
+        662,
+        584
+      ],
+      "render_xy": [
+        662.0,
+        584.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B3",
+      "frame": 101,
+      "source": 11.7,
+      "label": "hero_머리위",
+      "source_xy": [
+        680,
+        95
+      ],
+      "render_xy": [
+        680.0,
+        95.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B3",
+      "frame": 101,
+      "source": 11.7,
+      "label": "hero_몸통중심",
+      "source_xy": [
+        663,
+        573
+      ],
+      "render_xy": [
+        663.0,
+        573.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B3",
+      "frame": 113,
+      "source": 12.2,
+      "label": "hero_머리위",
+      "source_xy": [
+        693,
+        62
+      ],
+      "render_xy": [
+        693.0,
+        62.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B3",
+      "frame": 113,
+      "source": 12.2,
+      "label": "hero_몸통중심",
+      "source_xy": [
+        680,
+        562
+      ],
+      "render_xy": [
+        680.0,
+        562.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B3",
+      "frame": 125,
+      "source": 12.7,
+      "label": "hero_머리위",
+      "source_xy": [
+        747,
+        83
+      ],
+      "render_xy": [
+        747.0,
+        83.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B3",
+      "frame": 125,
+      "source": 12.7,
+      "label": "hero_몸통중심",
+      "source_xy": [
+        718,
+        568
+      ],
+      "render_xy": [
+        718.0,
+        568.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B3",
+      "frame": 129,
+      "source": 12.9,
+      "label": "hero_머리위",
+      "source_xy": [
+        748,
+        78
+      ],
+      "render_xy": [
+        748.0,
+        78.01
+      ],
+      "distance": 0.01,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B3",
+      "frame": 129,
+      "source": 12.9,
+      "label": "hero_몸통중심",
+      "source_xy": [
+        718,
+        568
+      ],
+      "render_xy": [
+        718.0,
+        568.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B3",
+      "frame": 89,
+      "source": 11.2,
+      "label": "건물1_모서리0",
+      "source_xy": [
+        0.0,
+        -60.0
+      ],
+      "render_xy": [
+        0.0,
+        -60.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B3",
+      "frame": 89,
+      "source": 11.2,
+      "label": "건물1_모서리3",
+      "source_xy": [
+        0.0,
+        720.0
+      ],
+      "render_xy": [
+        0.0,
+        720.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B3",
+      "frame": 89,
+      "source": 11.2,
+      "label": "건물2_모서리0",
+      "source_xy": [
+        478.0,
+        0.0
+      ],
+      "render_xy": [
+        478.0,
+        0.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B3",
+      "frame": 89,
+      "source": 11.2,
+      "label": "건물2_모서리3",
+      "source_xy": [
+        478.0,
+        583.0
+      ],
+      "render_xy": [
+        478.0,
+        583.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B3",
+      "frame": 89,
+      "source": 11.2,
+      "label": "건물3_모서리0",
+      "source_xy": [
+        1280.0,
+        -40.0
+      ],
+      "render_xy": [
+        1280.0,
+        -40.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B3",
+      "frame": 89,
+      "source": 11.2,
+      "label": "건물3_모서리3",
+      "source_xy": [
+        1280.0,
+        720.0
+      ],
+      "render_xy": [
+        1280.0,
+        720.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B3",
+      "frame": 89,
+      "source": 11.2,
+      "label": "건물4_모서리0",
+      "source_xy": [
+        820.0,
+        0.0
+      ],
+      "render_xy": [
+        820.0,
+        0.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B3",
+      "frame": 89,
+      "source": 11.2,
+      "label": "건물4_모서리3",
+      "source_xy": [
+        820.0,
+        570.0
+      ],
+      "render_xy": [
+        820.0,
+        570.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B3",
+      "frame": 89,
+      "source": 11.2,
+      "label": "건물5_모서리0",
+      "source_xy": [
+        567.0,
+        0.0
+      ],
+      "render_xy": [
+        567.0,
+        0.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B3",
+      "frame": 89,
+      "source": 11.2,
+      "label": "건물5_모서리3",
+      "source_xy": [
+        567.0,
+        430.0
+      ],
+      "render_xy": [
+        567.0,
+        430.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B4",
+      "frame": 130,
+      "source": 16.8,
+      "label": "hero_머리위",
+      "source_xy": [
+        704,
+        -65
+      ],
+      "render_xy": [
+        704.0,
+        -65.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B4",
+      "frame": 130,
+      "source": 16.8,
+      "label": "hero_몸통중심",
+      "source_xy": [
+        701,
+        1040
+      ],
+      "render_xy": [
+        701.0,
+        1040.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B4",
+      "frame": 142,
+      "source": 17.3,
+      "label": "hero_머리위",
+      "source_xy": [
+        705,
+        -89
+      ],
+      "render_xy": [
+        705.0,
+        -89.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B4",
+      "frame": 142,
+      "source": 17.3,
+      "label": "hero_몸통중심",
+      "source_xy": [
+        694,
+        1010
+      ],
+      "render_xy": [
+        694.0,
+        1010.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B4",
+      "frame": 149,
+      "source": 17.633333333333333,
+      "label": "hero_머리위",
+      "source_xy": [
+        706,
+        -89
+      ],
+      "render_xy": [
+        706.0,
+        -89.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B4",
+      "frame": 149,
+      "source": 17.633333333333333,
+      "label": "hero_몸통중심",
+      "source_xy": [
+        693,
+        1010
+      ],
+      "render_xy": [
+        693.0,
+        1010.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B4",
+      "frame": 130,
+      "source": 16.8,
+      "label": "건물1_모서리0",
+      "source_xy": [
+        0.0,
+        -50.0
+      ],
+      "render_xy": [
+        0.0,
+        -50.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B4",
+      "frame": 130,
+      "source": 16.8,
+      "label": "건물1_모서리3",
+      "source_xy": [
+        0.0,
+        720.0
+      ],
+      "render_xy": [
+        0.0,
+        720.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B4",
+      "frame": 130,
+      "source": 16.8,
+      "label": "건물2_모서리0",
+      "source_xy": [
+        1080.0,
+        -50.0
+      ],
+      "render_xy": [
+        1080.0,
+        -50.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B4",
+      "frame": 130,
+      "source": 16.8,
+      "label": "건물2_모서리3",
+      "source_xy": [
+        1080.0,
+        720.0
+      ],
+      "render_xy": [
+        1080.0,
+        720.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B5",
+      "frame": 150,
+      "source": 17.65,
+      "label": "hero_머리위",
+      "source_xy": [
+        548,
+        45
+      ],
+      "render_xy": [
+        548.0,
+        45.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B5",
+      "frame": 150,
+      "source": 17.65,
+      "label": "hero_몸통중심",
+      "source_xy": [
+        510,
+        292
+      ],
+      "render_xy": [
+        510.0,
+        292.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B5",
+      "frame": 162,
+      "source": 18.15,
+      "label": "hero_머리위",
+      "source_xy": [
+        532,
+        64
+      ],
+      "render_xy": [
+        532.0,
+        64.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B5",
+      "frame": 162,
+      "source": 18.15,
+      "label": "hero_몸통중심",
+      "source_xy": [
+        498,
+        315
+      ],
+      "render_xy": [
+        498.0,
+        315.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B5",
+      "frame": 174,
+      "source": 18.65,
+      "label": "hero_머리위",
+      "source_xy": [
+        704,
+        100
+      ],
+      "render_xy": [
+        704.0,
+        100.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B5",
+      "frame": 174,
+      "source": 18.65,
+      "label": "hero_몸통중심",
+      "source_xy": [
+        690,
+        361
+      ],
+      "render_xy": [
+        690.0,
+        361.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B5",
+      "frame": 174,
+      "source": 18.666666666666668,
+      "label": "hero_머리위",
+      "source_xy": [
+        704,
+        100
+      ],
+      "render_xy": [
+        704.0,
+        100.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B5",
+      "frame": 174,
+      "source": 18.666666666666668,
+      "label": "hero_몸통중심",
+      "source_xy": [
+        690,
+        361
+      ],
+      "render_xy": [
+        690.0,
+        361.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B5",
+      "frame": 150,
+      "source": 17.65,
+      "label": "child_머리위",
+      "source_xy": [
+        1100,
+        288
+      ],
+      "render_xy": [
+        1100.0,
+        288.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B5",
+      "frame": 150,
+      "source": 17.65,
+      "label": "child_몸통중심",
+      "source_xy": [
+        1100,
+        398
+      ],
+      "render_xy": [
+        1100.0,
+        398.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B5",
+      "frame": 162,
+      "source": 18.15,
+      "label": "child_머리위",
+      "source_xy": [
+        822,
+        286
+      ],
+      "render_xy": [
+        822.0,
+        286.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B5",
+      "frame": 162,
+      "source": 18.15,
+      "label": "child_몸통중심",
+      "source_xy": [
+        825,
+        413
+      ],
+      "render_xy": [
+        825.0,
+        413.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B5",
+      "frame": 174,
+      "source": 18.65,
+      "label": "child_머리위",
+      "source_xy": [
+        838,
+        317
+      ],
+      "render_xy": [
+        838.0,
+        317.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B5",
+      "frame": 174,
+      "source": 18.65,
+      "label": "child_몸통중심",
+      "source_xy": [
+        839,
+        464
+      ],
+      "render_xy": [
+        839.0,
+        464.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B5",
+      "frame": 174,
+      "source": 18.666666666666668,
+      "label": "child_머리위",
+      "source_xy": [
+        839,
+        318
+      ],
+      "render_xy": [
+        839.0,
+        318.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B5",
+      "frame": 174,
+      "source": 18.666666666666668,
+      "label": "child_몸통중심",
+      "source_xy": [
+        840,
+        465
+      ],
+      "render_xy": [
+        840.0,
+        465.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B5",
+      "frame": 150,
+      "source": 17.65,
+      "label": "건물1_모서리0",
+      "source_xy": [
+        0.0,
+        0.0
+      ],
+      "render_xy": [
+        -0.0,
+        -0.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B5",
+      "frame": 150,
+      "source": 17.65,
+      "label": "건물1_모서리3",
+      "source_xy": [
+        0.0,
+        420.0
+      ],
+      "render_xy": [
+        0.0,
+        420.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B6",
+      "frame": 175,
+      "source": 18.683333333333334,
+      "label": "hero_머리위",
+      "source_xy": [
+        600,
+        42
+      ],
+      "render_xy": [
+        600.0,
+        42.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B6",
+      "frame": 175,
+      "source": 18.683333333333334,
+      "label": "hero_몸통중심",
+      "source_xy": [
+        650,
+        950
+      ],
+      "render_xy": [
+        650.0,
+        950.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B6",
+      "frame": 187,
+      "source": 19.183333333333334,
+      "label": "hero_머리위",
+      "source_xy": [
+        723,
+        -90
+      ],
+      "render_xy": [
+        723.0,
+        -90.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B6",
+      "frame": 187,
+      "source": 19.183333333333334,
+      "label": "hero_몸통중심",
+      "source_xy": [
+        570,
+        1000
+      ],
+      "render_xy": [
+        570.0,
+        1000.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B6",
+      "frame": 195,
+      "source": 19.55,
+      "label": "hero_머리위",
+      "source_xy": [
+        722,
+        -100
+      ],
+      "render_xy": [
+        722.0,
+        -100.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B6",
+      "frame": 195,
+      "source": 19.55,
+      "label": "hero_몸통중심",
+      "source_xy": [
+        588,
+        1000
+      ],
+      "render_xy": [
+        588.0,
+        1000.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B6",
+      "frame": 175,
+      "source": 18.683333333333334,
+      "label": "건물1_모서리0",
+      "source_xy": [
+        0.0,
+        0.0
+      ],
+      "render_xy": [
+        0.0,
+        0.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B6",
+      "frame": 175,
+      "source": 18.683333333333334,
+      "label": "건물1_모서리3",
+      "source_xy": [
+        0.0,
+        720.0
+      ],
+      "render_xy": [
+        0.0,
+        720.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B7",
+      "frame": 196,
+      "source": 19.566666666666666,
+      "label": "gift_中心",
+      "source_xy": [
+        671,
+        422
+      ],
+      "render_xy": [
+        671.0,
+        422.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 렌더 소품 외곽 중심"
+    },
+    {
+      "shot": "B7",
+      "frame": 208,
+      "source": 20.066666666666666,
+      "label": "gift_中心",
+      "source_xy": [
+        640,
+        348
+      ],
+      "render_xy": [
+        640.0,
+        348.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 렌더 소품 외곽 중심"
+    },
+    {
+      "shot": "B7",
+      "frame": 212,
+      "source": 20.266666666666666,
+      "label": "gift_中心",
+      "source_xy": [
+        623,
+        343
+      ],
+      "render_xy": [
+        623.0,
+        343.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 렌더 소품 외곽 중심"
+    },
+    {
+      "shot": "B8",
+      "frame": 213,
+      "source": 20.283333333333335,
+      "label": "child_머리위",
+      "source_xy": [
+        764,
+        -110
+      ],
+      "render_xy": [
+        764.0,
+        -110.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B8",
+      "frame": 213,
+      "source": 20.283333333333335,
+      "label": "child_몸통중심",
+      "source_xy": [
+        750,
+        1100
+      ],
+      "render_xy": [
+        750.0,
+        1100.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B8",
+      "frame": 225,
+      "source": 20.783333333333335,
+      "label": "child_머리위",
+      "source_xy": [
+        761,
+        -128
+      ],
+      "render_xy": [
+        760.98,
+        -128.0
+      ],
+      "distance": 0.02,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B8",
+      "frame": 225,
+      "source": 20.783333333333335,
+      "label": "child_몸통중심",
+      "source_xy": [
+        698,
+        1100
+      ],
+      "render_xy": [
+        698.0,
+        1100.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B8",
+      "frame": 231,
+      "source": 21.066666666666666,
+      "label": "child_머리위",
+      "source_xy": [
+        772,
+        -129
+      ],
+      "render_xy": [
+        771.99,
+        -129.01
+      ],
+      "distance": 0.02,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B8",
+      "frame": 231,
+      "source": 21.066666666666666,
+      "label": "child_몸통중심",
+      "source_xy": [
+        710,
+        1100
+      ],
+      "render_xy": [
+        710.0,
+        1100.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 주석 / 3D 렌더 투영점"
+    },
+    {
+      "shot": "B8",
+      "frame": 213,
+      "source": 20.283333333333335,
+      "label": "건물1_모서리0",
+      "source_xy": [
+        0.0,
+        0.0
+      ],
+      "render_xy": [
+        -0.0,
+        0.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    },
+    {
+      "shot": "B8",
+      "frame": 213,
+      "source": 20.283333333333335,
+      "label": "건물1_모서리3",
+      "source_xy": [
+        0.0,
+        720.0
+      ],
+      "render_xy": [
+        -0.0,
+        720.0
+      ],
+      "distance": 0.0,
+      "method": "수동 원본 모서리 / 실제 메쉬 꼭짓점 투영"
+    }
+  ],
+  "camera": [
+    {
+      "shot": "B1",
+      "keys": [
+        1,
+        13,
+        25,
+        37,
+        49,
+        56
+      ],
+      "endpoints": [
+        {
+          "frame": 1,
+          "position": [
+            0.0,
+            0.0,
+            1.399999976158142
+          ],
+          "rotation_deg": [
+            92.99999234267702,
+            -0.0,
+            0.0
+          ],
+          "lens": 62.0
+        },
+        {
+          "frame": 56,
+          "position": [
+            0.0,
+            0.0,
+            1.399999976158142
+          ],
+          "rotation_deg": [
+            92.99999234267702,
+            -0.0,
+            0.0
+          ],
+          "lens": 62.0
+        }
+      ],
+      "interpretation": "원본 단안영상으로 역산한 작업 카메라; 실제 촬영 렌즈·절대높이는 확인 불가"
+    },
+    {
+      "shot": "B2",
+      "keys": [
+        57,
+        69,
+        81,
+        88
+      ],
+      "endpoints": [
+        {
+          "frame": 57,
+          "position": [
+            0.0,
+            -0.0,
+            5.0
+          ],
+          "rotation_deg": [
+            78.00000217054775,
+            -0.0,
+            0.0
+          ],
+          "lens": 32.0
+        },
+        {
+          "frame": 88,
+          "position": [
+            0.0,
+            -0.019999999552965164,
+            5.0
+          ],
+          "rotation_deg": [
+            78.00000217054775,
+            -0.0,
+            0.0
+          ],
+          "lens": 32.0
+        }
+      ],
+      "interpretation": "원본 단안영상으로 역산한 작업 카메라; 실제 촬영 렌즈·절대높이는 확인 불가"
+    },
+    {
+      "shot": "B3",
+      "keys": [
+        89,
+        101,
+        113,
+        125,
+        129
+      ],
+      "endpoints": [
+        {
+          "frame": 89,
+          "position": [
+            -0.0,
+            -0.0,
+            1.5499999523162842
+          ],
+          "rotation_deg": [
+            90.00000933466734,
+            -0.0,
+            0.0
+          ],
+          "lens": 50.0
+        },
+        {
+          "frame": 129,
+          "position": [
+            -0.0012564304051920772,
+            -0.03999999910593033,
+            1.5499999523162842
+          ],
+          "rotation_deg": [
+            90.00000250447816,
+            -3.022241936082734e-07,
+            1.8000000927782456
+          ],
+          "lens": 50.0
+        }
+      ],
+      "interpretation": "원본 단안영상으로 역산한 작업 카메라; 실제 촬영 렌즈·절대높이는 확인 불가"
+    },
+    {
+      "shot": "B4",
+      "keys": [
+        130,
+        142,
+        149
+      ],
+      "endpoints": [
+        {
+          "frame": 130,
+          "position": [
+            0.0,
+            0.0,
+            1.5
+          ],
+          "rotation_deg": [
+            90.00000933466734,
+            -0.0,
+            0.0
+          ],
+          "lens": 85.0
+        },
+        {
+          "frame": 149,
+          "position": [
+            0.0,
+            0.0,
+            1.5
+          ],
+          "rotation_deg": [
+            90.00000933466734,
+            -0.0,
+            0.0
+          ],
+          "lens": 85.0
+        }
+      ],
+      "interpretation": "원본 단안영상으로 역산한 작업 카메라; 실제 촬영 렌즈·절대높이는 확인 불가"
+    },
+    {
+      "shot": "B5",
+      "keys": [
+        150,
+        162,
+        174
+      ],
+      "endpoints": [
+        {
+          "frame": 150,
+          "position": [
+            0.0,
+            -0.0,
+            1.399999976158142
+          ],
+          "rotation_deg": [
+            86.00000466989775,
+            -0.0,
+            0.0
+          ],
+          "lens": 45.0
+        },
+        {
+          "frame": 174,
+          "position": [
+            0.0,
+            -0.029999999329447746,
+            1.399999976158142
+          ],
+          "rotation_deg": [
+            86.00000466989775,
+            -0.0,
+            0.0
+          ],
+          "lens": 45.0
+        }
+      ],
+      "interpretation": "원본 단안영상으로 역산한 작업 카메라; 실제 촬영 렌즈·절대높이는 확인 불가"
+    },
+    {
+      "shot": "B6",
+      "keys": [
+        175,
+        187,
+        195
+      ],
+      "endpoints": [
+        {
+          "frame": 175,
+          "position": [
+            0.0,
+            0.0,
+            1.5
+          ],
+          "rotation_deg": [
+            85.00000350370536,
+            -0.0,
+            0.0
+          ],
+          "lens": 72.0
+        },
+        {
+          "frame": 195,
+          "position": [
+            0.0,
+            0.0,
+            1.5
+          ],
+          "rotation_deg": [
+            85.00000350370536,
+            -0.0,
+            0.0
+          ],
+          "lens": 72.0
+        }
+      ],
+      "interpretation": "원본 단안영상으로 역산한 작업 카메라; 실제 촬영 렌즈·절대높이는 확인 불가"
+    },
+    {
+      "shot": "B7",
+      "keys": [
+        196,
+        208,
+        212
+      ],
+      "endpoints": [
+        {
+          "frame": 196,
+          "position": [
+            0.0,
+            0.0,
+            1.7000000476837158
+          ],
+          "rotation_deg": [
+            40.00000225146627,
+            -0.0,
+            0.0
+          ],
+          "lens": 68.0
+        },
+        {
+          "frame": 212,
+          "position": [
+            0.0,
+            0.0,
+            1.7000000476837158
+          ],
+          "rotation_deg": [
+            40.00000225146627,
+            -0.0,
+            0.0
+          ],
+          "lens": 68.0
+        }
+      ],
+      "interpretation": "원본 단안영상으로 역산한 작업 카메라; 실제 촬영 렌즈·절대높이는 확인 불가"
+    },
+    {
+      "shot": "B8",
+      "keys": [
+        213,
+        225,
+        231
+      ],
+      "endpoints": [
+        {
+          "frame": 213,
+          "position": [
+            0.0,
+            0.0,
+            1.100000023841858
+          ],
+          "rotation_deg": [
+            100.0000005060238,
+            -0.0,
+            0.0
+          ],
+          "lens": 85.0
+        },
+        {
+          "frame": 231,
+          "position": [
+            0.0,
+            0.0,
+            1.100000023841858
+          ],
+          "rotation_deg": [
+            100.0000005060238,
+            -0.0,
+            0.0
+          ],
+          "lens": 85.0
+        }
+      ],
+      "interpretation": "원본 단안영상으로 역산한 작업 카메라; 실제 촬영 렌즈·절대높이는 확인 불가"
+    }
+  ],
+  "render": {
+    "engine": "BLENDER_WORKBENCH",
+    "size": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "frames": 231,
+    "duration": 9.625,
+    "object_colors": "OBJECT",
+    "shadows": true,
+    "H264": "H264"
+  }
+}

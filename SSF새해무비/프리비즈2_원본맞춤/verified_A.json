@@ -1,0 +1,2617 @@
+{
+  "part": "A",
+  "points": [
+    {
+      "shot": "A1",
+      "source": 0.0,
+      "frame": 1,
+      "point": "산능선2_원본추적",
+      "source_xy": [
+        318.0,
+        142.0
+      ],
+      "model_xy": [
+        318.0,
+        142.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A1",
+      "source": 0.0,
+      "frame": 1,
+      "point": "산능선5_원본추적",
+      "source_xy": [
+        900.0,
+        65.0
+      ],
+      "model_xy": [
+        900.0,
+        65.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A1",
+      "source": 0.0,
+      "frame": 1,
+      "point": "산능선2",
+      "source_xy": [
+        318.0,
+        142.0
+      ],
+      "model_xy": [
+        318.0,
+        142.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A1",
+      "source": 0.0,
+      "frame": 1,
+      "point": "산능선5",
+      "source_xy": [
+        900.0,
+        65.0
+      ],
+      "model_xy": [
+        900.0,
+        65.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A1",
+      "source": 0.5,
+      "frame": 13,
+      "point": "산능선2_원본추적",
+      "source_xy": [
+        320.0,
+        144.0
+      ],
+      "model_xy": [
+        318.18,
+        141.95
+      ],
+      "raster_xy": null,
+      "error_px": 2.74,
+      "status": "추적 근거 약함"
+    },
+    {
+      "shot": "A1",
+      "source": 0.5,
+      "frame": 13,
+      "point": "산능선5_원본추적",
+      "source_xy": [
+        916.0,
+        76.0
+      ],
+      "model_xy": [
+        899.86,
+        64.99
+      ],
+      "raster_xy": null,
+      "error_px": 19.54,
+      "status": "추적 근거 약함"
+    },
+    {
+      "shot": "A1",
+      "source": 1.0,
+      "frame": 25,
+      "point": "산능선2_원본추적",
+      "source_xy": [
+        320.0,
+        144.0
+      ],
+      "model_xy": [
+        318.36,
+        141.9
+      ],
+      "raster_xy": null,
+      "error_px": 2.66,
+      "status": "추적 근거 약함"
+    },
+    {
+      "shot": "A1",
+      "source": 1.0,
+      "frame": 25,
+      "point": "산능선5_원본추적",
+      "source_xy": [
+        924.0,
+        68.0
+      ],
+      "model_xy": [
+        899.71,
+        64.99
+      ],
+      "raster_xy": null,
+      "error_px": 24.47,
+      "status": "추적 근거 약함"
+    },
+    {
+      "shot": "A1",
+      "source": 1.5,
+      "frame": 37,
+      "point": "산능선2_원본추적",
+      "source_xy": [
+        320.0,
+        144.0
+      ],
+      "model_xy": [
+        318.53,
+        141.86
+      ],
+      "raster_xy": null,
+      "error_px": 2.6,
+      "status": "추적 근거 약함"
+    },
+    {
+      "shot": "A1",
+      "source": 1.5,
+      "frame": 37,
+      "point": "산능선5_원본추적",
+      "source_xy": [
+        916.0,
+        72.0
+      ],
+      "model_xy": [
+        899.57,
+        64.98
+      ],
+      "raster_xy": null,
+      "error_px": 17.87,
+      "status": "추적 근거 약함"
+    },
+    {
+      "shot": "A1",
+      "source": 2.0,
+      "frame": 49,
+      "point": "산능선2_원본추적",
+      "source_xy": [
+        320.0,
+        144.0
+      ],
+      "model_xy": [
+        318.71,
+        141.81
+      ],
+      "raster_xy": null,
+      "error_px": 2.54,
+      "status": "추적 근거 약함"
+    },
+    {
+      "shot": "A1",
+      "source": 2.0,
+      "frame": 49,
+      "point": "산능선5_원본추적",
+      "source_xy": [
+        912.0,
+        80.0
+      ],
+      "model_xy": [
+        899.43,
+        64.98
+      ],
+      "raster_xy": null,
+      "error_px": 19.59,
+      "status": "추적 근거 약함"
+    },
+    {
+      "shot": "A1",
+      "source": 2.5,
+      "frame": 61,
+      "point": "산능선2_원본추적",
+      "source_xy": [
+        320.0,
+        144.0
+      ],
+      "model_xy": [
+        318.89,
+        141.76
+      ],
+      "raster_xy": null,
+      "error_px": 2.5,
+      "status": "추적 근거 약함"
+    },
+    {
+      "shot": "A1",
+      "source": 2.5,
+      "frame": 61,
+      "point": "산능선5_원본추적",
+      "source_xy": [
+        908.0,
+        80.0
+      ],
+      "model_xy": [
+        899.28,
+        64.97
+      ],
+      "raster_xy": null,
+      "error_px": 17.37,
+      "status": "추적 근거 약함"
+    },
+    {
+      "shot": "A1",
+      "source": 2.666667,
+      "frame": 64,
+      "point": "산능선2_원본추적",
+      "source_xy": [
+        320.0,
+        144.0
+      ],
+      "model_xy": [
+        318.93,
+        141.75
+      ],
+      "raster_xy": null,
+      "error_px": 2.49,
+      "status": "추적 근거 약함"
+    },
+    {
+      "shot": "A1",
+      "source": 2.666667,
+      "frame": 64,
+      "point": "산능선5_원본추적",
+      "source_xy": [
+        908.0,
+        80.0
+      ],
+      "model_xy": [
+        899.25,
+        64.97
+      ],
+      "raster_xy": null,
+      "error_px": 17.39,
+      "status": "추적 근거 약함"
+    },
+    {
+      "shot": "A2",
+      "source": 2.683333,
+      "frame": 65,
+      "point": "hero_머리위",
+      "source_xy": [
+        805.0,
+        30.0
+      ],
+      "model_xy": [
+        805.0,
+        30.03
+      ],
+      "raster_xy": [
+        802.0,
+        30.0
+      ],
+      "error_px": 3.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A2",
+      "source": 2.683333,
+      "frame": 65,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        765.0,
+        604.0
+      ],
+      "model_xy": [
+        765.0,
+        604.01
+      ],
+      "raster_xy": null,
+      "error_px": 0.01,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A2",
+      "source": 2.683333,
+      "frame": 65,
+      "point": "건물1_모서리0",
+      "source_xy": [
+        0.0,
+        -100.0
+      ],
+      "model_xy": [
+        0.0,
+        -100.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "A2",
+      "source": 2.683333,
+      "frame": 65,
+      "point": "건물1_모서리3",
+      "source_xy": [
+        0.0,
+        900.0
+      ],
+      "model_xy": [
+        0.0,
+        900.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "A2",
+      "source": 2.683333,
+      "frame": 65,
+      "point": "건물2_모서리0",
+      "source_xy": [
+        1015.0,
+        -100.0
+      ],
+      "model_xy": [
+        1015.0,
+        -100.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "A2",
+      "source": 2.683333,
+      "frame": 65,
+      "point": "건물2_모서리3",
+      "source_xy": [
+        1015.0,
+        900.0
+      ],
+      "model_xy": [
+        1015.0,
+        900.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "A2",
+      "source": 3.183333,
+      "frame": 77,
+      "point": "hero_머리위",
+      "source_xy": [
+        780.0,
+        104.0
+      ],
+      "model_xy": [
+        780.0,
+        103.99
+      ],
+      "raster_xy": [
+        780.0,
+        104.0
+      ],
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A2",
+      "source": 3.183333,
+      "frame": 77,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        760.0,
+        675.0
+      ],
+      "model_xy": [
+        760.0,
+        675.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A2",
+      "source": 3.683333,
+      "frame": 89,
+      "point": "hero_머리위",
+      "source_xy": [
+        753.0,
+        54.0
+      ],
+      "model_xy": [
+        752.99,
+        54.01
+      ],
+      "raster_xy": [
+        753.0,
+        54.0
+      ],
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A2",
+      "source": 3.683333,
+      "frame": 89,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        735.0,
+        690.0
+      ],
+      "model_xy": [
+        735.0,
+        690.01
+      ],
+      "raster_xy": null,
+      "error_px": 0.01,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A2",
+      "source": 4.183333,
+      "frame": 101,
+      "point": "hero_머리위",
+      "source_xy": [
+        735.0,
+        48.0
+      ],
+      "model_xy": [
+        735.0,
+        48.0
+      ],
+      "raster_xy": [
+        735.0,
+        48.0
+      ],
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A2",
+      "source": 4.183333,
+      "frame": 101,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        730.0,
+        700.0
+      ],
+      "model_xy": [
+        730.0,
+        700.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A2",
+      "source": 4.583333,
+      "frame": 110,
+      "point": "hero_머리위",
+      "source_xy": [
+        730.0,
+        50.0
+      ],
+      "model_xy": [
+        730.0,
+        50.0
+      ],
+      "raster_xy": [
+        730.0,
+        50.0
+      ],
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A2",
+      "source": 4.583333,
+      "frame": 110,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        730.0,
+        700.0
+      ],
+      "model_xy": [
+        730.0,
+        700.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A3",
+      "source": 4.6,
+      "frame": 111,
+      "point": "bell_외곽중심",
+      "source_xy": [
+        660.0,
+        488.0
+      ],
+      "model_xy": [
+        660.01,
+        487.96
+      ],
+      "raster_xy": null,
+      "error_px": 0.04,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A3",
+      "source": 4.6,
+      "frame": 111,
+      "point": "bell_폭",
+      "source_xy": [
+        370
+      ],
+      "model_xy": [
+        370.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A3",
+      "source": 4.6,
+      "frame": 111,
+      "point": "bell_높이",
+      "source_xy": [
+        320
+      ],
+      "model_xy": [
+        320.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A3",
+      "source": 4.6,
+      "frame": 111,
+      "point": "건물1_모서리0",
+      "source_xy": [
+        0.0,
+        0.0
+      ],
+      "model_xy": [
+        0.0,
+        0.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A3",
+      "source": 4.6,
+      "frame": 111,
+      "point": "건물1_모서리3",
+      "source_xy": [
+        0.0,
+        720.0
+      ],
+      "model_xy": [
+        0.0,
+        720.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "화면 밖: 추정값, 판정 제외"
+    },
+    {
+      "shot": "A3",
+      "source": 5.1,
+      "frame": 122,
+      "point": "bell_외곽중심",
+      "source_xy": [
+        650.0,
+        448.0
+      ],
+      "model_xy": [
+        650.0,
+        447.96
+      ],
+      "raster_xy": null,
+      "error_px": 0.04,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A3",
+      "source": 5.1,
+      "frame": 122,
+      "point": "bell_폭",
+      "source_xy": [
+        380
+      ],
+      "model_xy": [
+        380.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A3",
+      "source": 5.1,
+      "frame": 122,
+      "point": "bell_높이",
+      "source_xy": [
+        315
+      ],
+      "model_xy": [
+        315.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.116667,
+      "frame": 123,
+      "point": "건물2_모서리3_원본추적",
+      "source_xy": [
+        658.0,
+        460.0
+      ],
+      "model_xy": [
+        658.0,
+        460.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.116667,
+      "frame": 123,
+      "point": "건물3_모서리3_원본추적",
+      "source_xy": [
+        866.0,
+        454.0
+      ],
+      "model_xy": [
+        866.0,
+        454.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.116667,
+      "frame": 123,
+      "point": "hero_머리위",
+      "source_xy": [
+        555.0,
+        187.0
+      ],
+      "model_xy": [
+        555.0,
+        187.0
+      ],
+      "raster_xy": [
+        554.5,
+        187.0
+      ],
+      "error_px": 0.5,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.116667,
+      "frame": 123,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        550.0,
+        294.0
+      ],
+      "model_xy": [
+        550.0,
+        294.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.116667,
+      "frame": 123,
+      "point": "sleigh_외곽중심",
+      "source_xy": [
+        409.0,
+        543.0
+      ],
+      "model_xy": [
+        409.05,
+        543.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.05,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.116667,
+      "frame": 123,
+      "point": "sleigh_폭",
+      "source_xy": [
+        600
+      ],
+      "model_xy": [
+        600.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.116667,
+      "frame": 123,
+      "point": "sleigh_높이",
+      "source_xy": [
+        229
+      ],
+      "model_xy": [
+        229.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.116667,
+      "frame": 123,
+      "point": "gift_외곽중심",
+      "source_xy": [
+        612.0,
+        427.0
+      ],
+      "model_xy": [
+        612.0,
+        427.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.116667,
+      "frame": 123,
+      "point": "gift_폭",
+      "source_xy": [
+        47
+      ],
+      "model_xy": [
+        47.02
+      ],
+      "raster_xy": null,
+      "error_px": 0.02,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.116667,
+      "frame": 123,
+      "point": "gift_높이",
+      "source_xy": [
+        74
+      ],
+      "model_xy": [
+        74.02
+      ],
+      "raster_xy": null,
+      "error_px": 0.02,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.116667,
+      "frame": 123,
+      "point": "건물1_모서리0",
+      "source_xy": [
+        0.0,
+        0.0
+      ],
+      "model_xy": [
+        0.0,
+        0.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.116667,
+      "frame": 123,
+      "point": "건물1_모서리3",
+      "source_xy": [
+        0.0,
+        500.0
+      ],
+      "model_xy": [
+        -0.0,
+        500.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.116667,
+      "frame": 123,
+      "point": "건물2_모서리0",
+      "source_xy": [
+        658.0,
+        0.0
+      ],
+      "model_xy": [
+        658.0,
+        0.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.116667,
+      "frame": 123,
+      "point": "건물2_모서리3",
+      "source_xy": [
+        658.0,
+        460.0
+      ],
+      "model_xy": [
+        658.0,
+        460.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.116667,
+      "frame": 123,
+      "point": "건물3_모서리0",
+      "source_xy": [
+        866.0,
+        0.0
+      ],
+      "model_xy": [
+        866.0,
+        0.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.116667,
+      "frame": 123,
+      "point": "건물3_모서리3",
+      "source_xy": [
+        866.0,
+        454.0
+      ],
+      "model_xy": [
+        866.0,
+        454.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.116667,
+      "frame": 123,
+      "point": "건물4_모서리0",
+      "source_xy": [
+        1048.0,
+        0.0
+      ],
+      "model_xy": [
+        1048.0,
+        0.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.116667,
+      "frame": 123,
+      "point": "건물4_모서리3",
+      "source_xy": [
+        1048.0,
+        431.0
+      ],
+      "model_xy": [
+        1048.0,
+        431.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.116667,
+      "frame": 123,
+      "point": "건물5_모서리0",
+      "source_xy": [
+        1180.0,
+        0.0
+      ],
+      "model_xy": [
+        1180.0,
+        0.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.116667,
+      "frame": 123,
+      "point": "건물5_모서리3",
+      "source_xy": [
+        1180.0,
+        419.0
+      ],
+      "model_xy": [
+        1180.0,
+        419.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.616667,
+      "frame": 135,
+      "point": "건물2_모서리3_원본추적",
+      "source_xy": [
+        632.0,
+        460.0
+      ],
+      "model_xy": [
+        658.0,
+        460.0
+      ],
+      "raster_xy": null,
+      "error_px": 26.0,
+      "status": "추적 근거 약함"
+    },
+    {
+      "shot": "A4",
+      "source": 5.616667,
+      "frame": 135,
+      "point": "건물3_모서리3_원본추적",
+      "source_xy": [
+        864.0,
+        456.0
+      ],
+      "model_xy": [
+        866.0,
+        454.0
+      ],
+      "raster_xy": null,
+      "error_px": 2.83,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.616667,
+      "frame": 135,
+      "point": "hero_머리위",
+      "source_xy": [
+        635.0,
+        178.0
+      ],
+      "model_xy": [
+        635.0,
+        178.0
+      ],
+      "raster_xy": [
+        634.5,
+        178.0
+      ],
+      "error_px": 0.5,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.616667,
+      "frame": 135,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        632.0,
+        299.0
+      ],
+      "model_xy": [
+        632.0,
+        299.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.616667,
+      "frame": 135,
+      "point": "sleigh_외곽중심",
+      "source_xy": [
+        553.0,
+        529.0
+      ],
+      "model_xy": [
+        560.12,
+        524.49
+      ],
+      "raster_xy": null,
+      "error_px": 8.43,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.616667,
+      "frame": 135,
+      "point": "sleigh_폭",
+      "source_xy": [
+        445
+      ],
+      "model_xy": [
+        445.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.616667,
+      "frame": 135,
+      "point": "sleigh_높이",
+      "source_xy": [
+        185
+      ],
+      "model_xy": [
+        185.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.616667,
+      "frame": 135,
+      "point": "gift_외곽중심",
+      "source_xy": [
+        697.0,
+        451.0
+      ],
+      "model_xy": [
+        697.0,
+        451.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.616667,
+      "frame": 135,
+      "point": "gift_폭",
+      "source_xy": [
+        46
+      ],
+      "model_xy": [
+        46.01
+      ],
+      "raster_xy": null,
+      "error_px": 0.01,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 5.616667,
+      "frame": 135,
+      "point": "gift_높이",
+      "source_xy": [
+        71
+      ],
+      "model_xy": [
+        71.01
+      ],
+      "raster_xy": null,
+      "error_px": 0.01,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 6.1,
+      "frame": 146,
+      "point": "건물2_모서리3_원본추적",
+      "source_xy": [
+        676.0,
+        464.0
+      ],
+      "model_xy": [
+        658.0,
+        460.0
+      ],
+      "raster_xy": null,
+      "error_px": 18.44,
+      "status": "추적 근거 약함"
+    },
+    {
+      "shot": "A4",
+      "source": 6.1,
+      "frame": 146,
+      "point": "건물3_모서리3_원본추적",
+      "source_xy": [
+        864.0,
+        456.0
+      ],
+      "model_xy": [
+        866.0,
+        454.0
+      ],
+      "raster_xy": null,
+      "error_px": 2.83,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 6.1,
+      "frame": 146,
+      "point": "hero_머리위",
+      "source_xy": [
+        673.0,
+        171.0
+      ],
+      "model_xy": [
+        673.0,
+        171.0
+      ],
+      "raster_xy": [
+        673.0,
+        171.0
+      ],
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 6.1,
+      "frame": 146,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        670.0,
+        298.0
+      ],
+      "model_xy": [
+        670.0,
+        298.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 6.1,
+      "frame": 146,
+      "point": "sleigh_외곽중심",
+      "source_xy": [
+        605.0,
+        519.0
+      ],
+      "model_xy": [
+        604.99,
+        519.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.01,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 6.1,
+      "frame": 146,
+      "point": "sleigh_폭",
+      "source_xy": [
+        370
+      ],
+      "model_xy": [
+        370.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 6.1,
+      "frame": 146,
+      "point": "sleigh_높이",
+      "source_xy": [
+        175
+      ],
+      "model_xy": [
+        175.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 6.1,
+      "frame": 146,
+      "point": "gift_외곽중심",
+      "source_xy": [
+        750.0,
+        454.0
+      ],
+      "model_xy": [
+        750.0,
+        454.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 6.1,
+      "frame": 146,
+      "point": "gift_폭",
+      "source_xy": [
+        43
+      ],
+      "model_xy": [
+        43.01
+      ],
+      "raster_xy": null,
+      "error_px": 0.01,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A4",
+      "source": 6.1,
+      "frame": 146,
+      "point": "gift_높이",
+      "source_xy": [
+        70
+      ],
+      "model_xy": [
+        70.01
+      ],
+      "raster_xy": null,
+      "error_px": 0.01,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A5",
+      "source": 6.116667,
+      "frame": 147,
+      "point": "gift_외곽중심",
+      "source_xy": [
+        940.0,
+        215.0
+      ],
+      "model_xy": [
+        940.0,
+        215.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A5",
+      "source": 6.116667,
+      "frame": 147,
+      "point": "gift_폭",
+      "source_xy": [
+        180
+      ],
+      "model_xy": [
+        180.02
+      ],
+      "raster_xy": null,
+      "error_px": 0.02,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A5",
+      "source": 6.116667,
+      "frame": 147,
+      "point": "gift_높이",
+      "source_xy": [
+        320
+      ],
+      "model_xy": [
+        320.1
+      ],
+      "raster_xy": null,
+      "error_px": 0.1,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A5",
+      "source": 6.616667,
+      "frame": 159,
+      "point": "gift_외곽중심",
+      "source_xy": [
+        554.0,
+        235.0
+      ],
+      "model_xy": [
+        554.0,
+        235.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A5",
+      "source": 6.616667,
+      "frame": 159,
+      "point": "gift_폭",
+      "source_xy": [
+        182
+      ],
+      "model_xy": [
+        182.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A5",
+      "source": 6.616667,
+      "frame": 159,
+      "point": "gift_높이",
+      "source_xy": [
+        312
+      ],
+      "model_xy": [
+        312.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A5",
+      "source": 7.116667,
+      "frame": 171,
+      "point": "gift_외곽중심",
+      "source_xy": [
+        635.0,
+        240.0
+      ],
+      "model_xy": [
+        635.0,
+        240.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A5",
+      "source": 7.116667,
+      "frame": 171,
+      "point": "gift_폭",
+      "source_xy": [
+        180
+      ],
+      "model_xy": [
+        180.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A5",
+      "source": 7.116667,
+      "frame": 171,
+      "point": "gift_높이",
+      "source_xy": [
+        307
+      ],
+      "model_xy": [
+        307.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A5",
+      "source": 7.55,
+      "frame": 181,
+      "point": "gift_외곽중심",
+      "source_xy": [
+        625.0,
+        240.0
+      ],
+      "model_xy": [
+        625.0,
+        240.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A5",
+      "source": 7.55,
+      "frame": 181,
+      "point": "gift_폭",
+      "source_xy": [
+        180
+      ],
+      "model_xy": [
+        180.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "A5",
+      "source": 7.55,
+      "frame": 181,
+      "point": "gift_높이",
+      "source_xy": [
+        307
+      ],
+      "model_xy": [
+        307.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    }
+  ],
+  "checks": [
+    {
+      "item": "A1 f1 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "A1 f13 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "A1 f25 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "A1 f37 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "A1 f49 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "A1 f61 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "A1 f64 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "A1 f1 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "A1 f1 컷별 그림자 방향",
+      "expected": [
+        0.6504868865013123,
+        0.629033088684082,
+        0.4256571829319
+      ],
+      "actual": [
+        0.6504868865013123,
+        0.629033088684082,
+        0.4256571829319
+      ],
+      "pass": true
+    },
+    {
+      "item": "A1 f32 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "A1 f32 컷별 그림자 방향",
+      "expected": [
+        0.6504868865013123,
+        0.629033088684082,
+        0.4256571829319
+      ],
+      "actual": [
+        0.6504868865013123,
+        0.629033088684082,
+        0.4256571829319
+      ],
+      "pass": true
+    },
+    {
+      "item": "A1 f64 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "A1 f64 컷별 그림자 방향",
+      "expected": [
+        0.6504868865013123,
+        0.629033088684082,
+        0.4256571829319
+      ],
+      "actual": [
+        0.6504868865013123,
+        0.629033088684082,
+        0.4256571829319
+      ],
+      "pass": true
+    },
+    {
+      "item": "A2 hero 키(m)",
+      "expected": 1.68,
+      "actual": 1.68,
+      "pass": true
+    },
+    {
+      "item": "A2 hero 몸통·머리 색",
+      "expected": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "actual": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "A2 hero 지정 색 계열",
+      "expected": "hero",
+      "actual": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "A2 hero 구성",
+      "expected": "몸통1+머리1+점눈2+직선입1",
+      "actual": 5,
+      "pass": true
+    },
+    {
+      "item": "A2 f65 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "A2 f77 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "A2 f89 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "A2 f101 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "A2 f110 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "A2 f65 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "A2 f65 컷별 그림자 방향",
+      "expected": [
+        0.5563485622406006,
+        -0.4707566797733307,
+        0.6847367882728577
+      ],
+      "actual": [
+        0.5563485622406006,
+        -0.4707566797733307,
+        0.6847367882728577
+      ],
+      "pass": true
+    },
+    {
+      "item": "A2 f65 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "A2 f87 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "A2 f87 컷별 그림자 방향",
+      "expected": [
+        0.5563485622406006,
+        -0.4707566797733307,
+        0.6847367882728577
+      ],
+      "actual": [
+        0.5563485622406006,
+        -0.4707566797733307,
+        0.6847367882728577
+      ],
+      "pass": true
+    },
+    {
+      "item": "A2 f87 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "A2 f110 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "A2 f110 컷별 그림자 방향",
+      "expected": [
+        0.5563485622406006,
+        -0.4707566797733307,
+        0.6847367882728577
+      ],
+      "actual": [
+        0.5563485622406006,
+        -0.4707566797733307,
+        0.6847367882728577
+      ],
+      "pass": true
+    },
+    {
+      "item": "A2 f110 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "A3 f111 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "A3 f122 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "A3 f111 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "A3 f111 컷별 그림자 방향",
+      "expected": [
+        0.5563486218452454,
+        -0.7303111553192139,
+        0.3963860273361206
+      ],
+      "actual": [
+        0.5563486218452454,
+        -0.7303111553192139,
+        0.3963860273361206
+      ],
+      "pass": true
+    },
+    {
+      "item": "A3 f116 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "A3 f116 컷별 그림자 방향",
+      "expected": [
+        0.5563486218452454,
+        -0.7303111553192139,
+        0.3963860273361206
+      ],
+      "actual": [
+        0.5563486218452454,
+        -0.7303111553192139,
+        0.3963860273361206
+      ],
+      "pass": true
+    },
+    {
+      "item": "A3 f122 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "A3 f122 컷별 그림자 방향",
+      "expected": [
+        0.5563486218452454,
+        -0.7303111553192139,
+        0.3963860273361206
+      ],
+      "actual": [
+        0.5563486218452454,
+        -0.7303111553192139,
+        0.3963860273361206
+      ],
+      "pass": true
+    },
+    {
+      "item": "A4 hero 키(m)",
+      "expected": 1.68,
+      "actual": 1.68,
+      "pass": true
+    },
+    {
+      "item": "A4 hero 몸통·머리 색",
+      "expected": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "actual": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "A4 hero 지정 색 계열",
+      "expected": "hero",
+      "actual": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "A4 hero 구성",
+      "expected": "몸통1+머리1+점눈2+직선입1",
+      "actual": 5,
+      "pass": true
+    },
+    {
+      "item": "A4 f123 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "A4 f135 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "A4 f146 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "A4 f123 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "A4 f123 컷별 그림자 방향",
+      "expected": [
+        0.6504868268966675,
+        0.5171588659286499,
+        0.5562493205070496
+      ],
+      "actual": [
+        0.6504868268966675,
+        0.5171588659286499,
+        0.5562493205070496
+      ],
+      "pass": true
+    },
+    {
+      "item": "A4 f123 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "A4 f134 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "A4 f134 컷별 그림자 방향",
+      "expected": [
+        0.6504868268966675,
+        0.5171588659286499,
+        0.5562493205070496
+      ],
+      "actual": [
+        0.6504868268966675,
+        0.5171588659286499,
+        0.5562493205070496
+      ],
+      "pass": true
+    },
+    {
+      "item": "A4 f134 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "A4 f146 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "A4 f146 컷별 그림자 방향",
+      "expected": [
+        0.6504868268966675,
+        0.5171588659286499,
+        0.5562493205070496
+      ],
+      "actual": [
+        0.6504868268966675,
+        0.5171588659286499,
+        0.5562493205070496
+      ],
+      "pass": true
+    },
+    {
+      "item": "A4 f146 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "A5 f147 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "A5 f159 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "A5 f171 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "A5 f181 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "A5 f147 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "A5 f147 컷별 그림자 방향",
+      "expected": [
+        0.5563486218452454,
+        -0.13726815581321716,
+        0.8195326328277588
+      ],
+      "actual": [
+        0.5563486218452454,
+        -0.13726815581321716,
+        0.8195326328277588
+      ],
+      "pass": true
+    },
+    {
+      "item": "A5 f164 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "A5 f164 컷별 그림자 방향",
+      "expected": [
+        0.5563486218452454,
+        -0.13726815581321716,
+        0.8195326328277588
+      ],
+      "actual": [
+        0.5563486218452454,
+        -0.13726815581321716,
+        0.8195326328277588
+      ],
+      "pass": true
+    },
+    {
+      "item": "A5 f181 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "A5 f181 컷별 그림자 방향",
+      "expected": [
+        0.5563486218452454,
+        -0.13726815581321716,
+        0.8195326328277588
+      ],
+      "actual": [
+        0.5563486218452454,
+        -0.13726815581321716,
+        0.8195326328277588
+      ],
+      "pass": true
+    },
+    {
+      "item": "카메라 배경 모두 상대경로/외부 파일",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "item": "Workbench",
+      "expected": "BLENDER_WORKBENCH",
+      "actual": "BLENDER_WORKBENCH",
+      "pass": true
+    },
+    {
+      "item": "오브젝트 색",
+      "expected": "OBJECT",
+      "actual": "OBJECT",
+      "pass": true
+    },
+    {
+      "item": "그림자 켬",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "item": "최종 MP4 디코드",
+      "expected": {
+        "frames": 181,
+        "fps": 24.0,
+        "size": [
+          1280,
+          720
+        ]
+      },
+      "actual": {
+        "frames": 181,
+        "fps": 24.0,
+        "size": [
+          1280,
+          720
+        ]
+      },
+      "pass": true
+    },
+    {
+      "item": "H.264 avc1",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    }
+  ],
+  "cameras": [
+    {
+      "shot": "A1",
+      "frame": 1,
+      "source": 0.0,
+      "location": [
+        0.0,
+        -0.0,
+        32.0
+      ],
+      "rotation_deg": [
+        75.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 32.0
+    },
+    {
+      "shot": "A1",
+      "frame": 13,
+      "source": 0.5,
+      "location": [
+        0.0,
+        -0.05714,
+        32.0
+      ],
+      "rotation_deg": [
+        75.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 32.0
+    },
+    {
+      "shot": "A1",
+      "frame": 25,
+      "source": 1.0,
+      "location": [
+        0.0,
+        -0.11429,
+        32.0
+      ],
+      "rotation_deg": [
+        75.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 32.0
+    },
+    {
+      "shot": "A1",
+      "frame": 37,
+      "source": 1.5,
+      "location": [
+        0.0,
+        -0.17143,
+        32.0
+      ],
+      "rotation_deg": [
+        75.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 32.0
+    },
+    {
+      "shot": "A1",
+      "frame": 49,
+      "source": 2.0,
+      "location": [
+        0.0,
+        -0.22857,
+        32.0
+      ],
+      "rotation_deg": [
+        75.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 32.0
+    },
+    {
+      "shot": "A1",
+      "frame": 61,
+      "source": 2.5,
+      "location": [
+        0.0,
+        -0.28571,
+        32.0
+      ],
+      "rotation_deg": [
+        75.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 32.0
+    },
+    {
+      "shot": "A1",
+      "frame": 64,
+      "source": 2.6666666666666665,
+      "location": [
+        0.0,
+        -0.3,
+        32.0
+      ],
+      "rotation_deg": [
+        75.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 32.0
+    },
+    {
+      "shot": "A2",
+      "frame": 65,
+      "source": 2.683333333333333,
+      "location": [
+        0.0,
+        -0.0,
+        1.55
+      ],
+      "rotation_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 62.0
+    },
+    {
+      "shot": "A2",
+      "frame": 77,
+      "source": 3.183333333333333,
+      "location": [
+        9e-05,
+        -0.004,
+        1.55
+      ],
+      "rotation_deg": [
+        90.5867,
+        -0.0,
+        -1.2267
+      ],
+      "lens": 62.0
+    },
+    {
+      "shot": "A2",
+      "frame": 89,
+      "source": 3.683333333333333,
+      "location": [
+        0.00034,
+        -0.008,
+        1.55
+      ],
+      "rotation_deg": [
+        91.1733,
+        0.0,
+        -2.4533
+      ],
+      "lens": 62.0
+    },
+    {
+      "shot": "A2",
+      "frame": 101,
+      "source": 4.183333333333334,
+      "location": [
+        0.00077,
+        -0.012,
+        1.55
+      ],
+      "rotation_deg": [
+        91.76,
+        -0.0,
+        -3.68
+      ],
+      "lens": 62.0
+    },
+    {
+      "shot": "A2",
+      "frame": 110,
+      "source": 4.583333333333333,
+      "location": [
+        0.0012,
+        -0.015,
+        1.55
+      ],
+      "rotation_deg": [
+        92.2,
+        0.0,
+        -4.6
+      ],
+      "lens": 62.0
+    },
+    {
+      "shot": "A3",
+      "frame": 111,
+      "source": 4.6,
+      "location": [
+        0.0,
+        0.0,
+        1.5
+      ],
+      "rotation_deg": [
+        117.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 60.0
+    },
+    {
+      "shot": "A3",
+      "frame": 122,
+      "source": 5.1,
+      "location": [
+        0.0,
+        0.0,
+        1.5
+      ],
+      "rotation_deg": [
+        117.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 60.0
+    },
+    {
+      "shot": "A4",
+      "frame": 123,
+      "source": 5.116666666666666,
+      "location": [
+        0.0,
+        0.0,
+        1.2
+      ],
+      "rotation_deg": [
+        88.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 32.0
+    },
+    {
+      "shot": "A4",
+      "frame": 135,
+      "source": 5.616666666666666,
+      "location": [
+        0.0,
+        0.0,
+        1.2
+      ],
+      "rotation_deg": [
+        88.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 32.0
+    },
+    {
+      "shot": "A4",
+      "frame": 146,
+      "source": 6.1,
+      "location": [
+        0.0,
+        0.0,
+        1.2
+      ],
+      "rotation_deg": [
+        88.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 32.0
+    },
+    {
+      "shot": "A5",
+      "frame": 147,
+      "source": 6.116666666666666,
+      "location": [
+        0.0,
+        -0.0,
+        0.85
+      ],
+      "rotation_deg": [
+        65.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 65.0
+    },
+    {
+      "shot": "A5",
+      "frame": 159,
+      "source": 6.616666666666666,
+      "location": [
+        7e-05,
+        -0.01059,
+        0.85
+      ],
+      "rotation_deg": [
+        65.0,
+        -0.0,
+        -0.3529
+      ],
+      "lens": 65.0
+    },
+    {
+      "shot": "A5",
+      "frame": 171,
+      "source": 7.116666666666666,
+      "location": [
+        0.00026,
+        -0.02118,
+        0.85
+      ],
+      "rotation_deg": [
+        65.0,
+        -0.0,
+        -0.7059
+      ],
+      "lens": 65.0
+    },
+    {
+      "shot": "A5",
+      "frame": 181,
+      "source": 7.55,
+      "location": [
+        0.00052,
+        -0.03,
+        0.85
+      ],
+      "rotation_deg": [
+        65.0,
+        -0.0,
+        -1.0
+      ],
+      "lens": 65.0
+    }
+  ],
+  "motion": [
+    {
+      "shot": "A4",
+      "object": "A4_gift",
+      "kind": "gift",
+      "changed_frames": [
+        123,
+        146
+      ],
+      "source_cut": [
+        5.116666666666666,
+        6.116666666666666
+      ]
+    },
+    {
+      "shot": "A4",
+      "object": "A4_sleigh",
+      "kind": "sleigh",
+      "changed_frames": [
+        123,
+        146
+      ],
+      "source_cut": [
+        5.116666666666666,
+        6.116666666666666
+      ]
+    },
+    {
+      "shot": "A5",
+      "object": "A5_gift",
+      "kind": "gift",
+      "changed_frames": [
+        147,
+        181
+      ],
+      "source_cut": [
+        6.116666666666666,
+        7.566666666666666
+      ]
+    }
+  ],
+  "comparison": [
+    {
+      "shot": "A1",
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          78,
+          32
+        ],
+        [
+          160,
+          64
+        ]
+      ]
+    },
+    {
+      "shot": "A2",
+      "pairs": [
+        [
+          161,
+          65
+        ],
+        [
+          216,
+          87
+        ],
+        [
+          275,
+          110
+        ]
+      ]
+    },
+    {
+      "shot": "A3",
+      "pairs": [
+        [
+          276,
+          111
+        ],
+        [
+          290,
+          116
+        ],
+        [
+          306,
+          122
+        ]
+      ]
+    },
+    {
+      "shot": "A4",
+      "pairs": [
+        [
+          307,
+          123
+        ],
+        [
+          334,
+          134
+        ],
+        [
+          366,
+          146
+        ]
+      ]
+    },
+    {
+      "shot": "A5",
+      "pairs": [
+        [
+          367,
+          147
+        ],
+        [
+          410,
+          164
+        ],
+        [
+          453,
+          181
+        ]
+      ]
+    }
+  ]
+}

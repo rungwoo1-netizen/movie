@@ -1,3 +1,5 @@
 .DS_Store
 *.blend[0-9]*
 복도POV/업로드용/
+__pycache__/
+SSF새해무비/**/검증렌더/

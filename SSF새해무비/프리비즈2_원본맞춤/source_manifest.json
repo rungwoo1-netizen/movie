@@ -1,0 +1,800 @@
+[
+  {
+    "shot": "A1",
+    "source_frame": 0,
+    "source_seconds": 0.0,
+    "file": "A1_0.00000.png"
+  },
+  {
+    "shot": "A1",
+    "source_frame": 30,
+    "source_seconds": 0.5,
+    "file": "A1_0.50000.png"
+  },
+  {
+    "shot": "A1",
+    "source_frame": 60,
+    "source_seconds": 1.0,
+    "file": "A1_1.00000.png"
+  },
+  {
+    "shot": "A1",
+    "source_frame": 90,
+    "source_seconds": 1.5,
+    "file": "A1_1.50000.png"
+  },
+  {
+    "shot": "A1",
+    "source_frame": 120,
+    "source_seconds": 2.0,
+    "file": "A1_2.00000.png"
+  },
+  {
+    "shot": "A1",
+    "source_frame": 150,
+    "source_seconds": 2.5,
+    "file": "A1_2.50000.png"
+  },
+  {
+    "shot": "A1",
+    "source_frame": 160,
+    "source_seconds": 2.6666666666666665,
+    "file": "A1_2.66667.png"
+  },
+  {
+    "shot": "A2",
+    "source_frame": 161,
+    "source_seconds": 2.683333333333333,
+    "file": "A2_2.68333.png"
+  },
+  {
+    "shot": "A2",
+    "source_frame": 191,
+    "source_seconds": 3.183333333333333,
+    "file": "A2_3.18333.png"
+  },
+  {
+    "shot": "A2",
+    "source_frame": 221,
+    "source_seconds": 3.683333333333333,
+    "file": "A2_3.68333.png"
+  },
+  {
+    "shot": "A2",
+    "source_frame": 251,
+    "source_seconds": 4.183333333333334,
+    "file": "A2_4.18333.png"
+  },
+  {
+    "shot": "A2",
+    "source_frame": 275,
+    "source_seconds": 4.583333333333333,
+    "file": "A2_4.58333.png"
+  },
+  {
+    "shot": "A3",
+    "source_frame": 276,
+    "source_seconds": 4.6,
+    "file": "A3_4.60000.png"
+  },
+  {
+    "shot": "A3",
+    "source_frame": 306,
+    "source_seconds": 5.1,
+    "file": "A3_5.10000.png"
+  },
+  {
+    "shot": "A4",
+    "source_frame": 307,
+    "source_seconds": 5.116666666666666,
+    "file": "A4_5.11667.png"
+  },
+  {
+    "shot": "A4",
+    "source_frame": 337,
+    "source_seconds": 5.616666666666666,
+    "file": "A4_5.61667.png"
+  },
+  {
+    "shot": "A4",
+    "source_frame": 366,
+    "source_seconds": 6.1,
+    "file": "A4_6.10000.png"
+  },
+  {
+    "shot": "A5",
+    "source_frame": 367,
+    "source_seconds": 6.116666666666666,
+    "file": "A5_6.11667.png"
+  },
+  {
+    "shot": "A5",
+    "source_frame": 397,
+    "source_seconds": 6.616666666666666,
+    "file": "A5_6.61667.png"
+  },
+  {
+    "shot": "A5",
+    "source_frame": 427,
+    "source_seconds": 7.116666666666666,
+    "file": "A5_7.11667.png"
+  },
+  {
+    "shot": "A5",
+    "source_frame": 453,
+    "source_seconds": 7.55,
+    "file": "A5_7.55000.png"
+  },
+  {
+    "shot": "B1",
+    "source_frame": 454,
+    "source_seconds": 7.566666666666666,
+    "file": "B1_7.56667.png"
+  },
+  {
+    "shot": "B1",
+    "source_frame": 484,
+    "source_seconds": 8.066666666666666,
+    "file": "B1_8.06667.png"
+  },
+  {
+    "shot": "B1",
+    "source_frame": 514,
+    "source_seconds": 8.566666666666666,
+    "file": "B1_8.56667.png"
+  },
+  {
+    "shot": "B1",
+    "source_frame": 544,
+    "source_seconds": 9.066666666666666,
+    "file": "B1_9.06667.png"
+  },
+  {
+    "shot": "B1",
+    "source_frame": 574,
+    "source_seconds": 9.566666666666666,
+    "file": "B1_9.56667.png"
+  },
+  {
+    "shot": "B1",
+    "source_frame": 592,
+    "source_seconds": 9.866666666666667,
+    "file": "B1_9.86667.png"
+  },
+  {
+    "shot": "B2",
+    "source_frame": 593,
+    "source_seconds": 9.883333333333333,
+    "file": "B2_9.88333.png"
+  },
+  {
+    "shot": "B2",
+    "source_frame": 623,
+    "source_seconds": 10.383333333333333,
+    "file": "B2_10.38333.png"
+  },
+  {
+    "shot": "B2",
+    "source_frame": 653,
+    "source_seconds": 10.883333333333333,
+    "file": "B2_10.88333.png"
+  },
+  {
+    "shot": "B2",
+    "source_frame": 671,
+    "source_seconds": 11.183333333333334,
+    "file": "B2_11.18333.png"
+  },
+  {
+    "shot": "B3",
+    "source_frame": 672,
+    "source_seconds": 11.2,
+    "file": "B3_11.20000.png"
+  },
+  {
+    "shot": "B3",
+    "source_frame": 702,
+    "source_seconds": 11.7,
+    "file": "B3_11.70000.png"
+  },
+  {
+    "shot": "B3",
+    "source_frame": 732,
+    "source_seconds": 12.2,
+    "file": "B3_12.20000.png"
+  },
+  {
+    "shot": "B3",
+    "source_frame": 762,
+    "source_seconds": 12.7,
+    "file": "B3_12.70000.png"
+  },
+  {
+    "shot": "B3",
+    "source_frame": 774,
+    "source_seconds": 12.9,
+    "file": "B3_12.90000.png"
+  },
+  {
+    "shot": "B4",
+    "source_frame": 1008,
+    "source_seconds": 16.8,
+    "file": "B4_16.80000.png"
+  },
+  {
+    "shot": "B4",
+    "source_frame": 1038,
+    "source_seconds": 17.3,
+    "file": "B4_17.30000.png"
+  },
+  {
+    "shot": "B4",
+    "source_frame": 1058,
+    "source_seconds": 17.633333333333333,
+    "file": "B4_17.63333.png"
+  },
+  {
+    "shot": "B5",
+    "source_frame": 1059,
+    "source_seconds": 17.65,
+    "file": "B5_17.65000.png"
+  },
+  {
+    "shot": "B5",
+    "source_frame": 1089,
+    "source_seconds": 18.15,
+    "file": "B5_18.15000.png"
+  },
+  {
+    "shot": "B5",
+    "source_frame": 1119,
+    "source_seconds": 18.65,
+    "file": "B5_18.65000.png"
+  },
+  {
+    "shot": "B5",
+    "source_frame": 1120,
+    "source_seconds": 18.666666666666668,
+    "file": "B5_18.66667.png"
+  },
+  {
+    "shot": "B6",
+    "source_frame": 1121,
+    "source_seconds": 18.683333333333334,
+    "file": "B6_18.68333.png"
+  },
+  {
+    "shot": "B6",
+    "source_frame": 1151,
+    "source_seconds": 19.183333333333334,
+    "file": "B6_19.18333.png"
+  },
+  {
+    "shot": "B6",
+    "source_frame": 1173,
+    "source_seconds": 19.55,
+    "file": "B6_19.55000.png"
+  },
+  {
+    "shot": "B7",
+    "source_frame": 1174,
+    "source_seconds": 19.566666666666666,
+    "file": "B7_19.56667.png"
+  },
+  {
+    "shot": "B7",
+    "source_frame": 1204,
+    "source_seconds": 20.066666666666666,
+    "file": "B7_20.06667.png"
+  },
+  {
+    "shot": "B7",
+    "source_frame": 1216,
+    "source_seconds": 20.266666666666666,
+    "file": "B7_20.26667.png"
+  },
+  {
+    "shot": "B8",
+    "source_frame": 1217,
+    "source_seconds": 20.283333333333335,
+    "file": "B8_20.28333.png"
+  },
+  {
+    "shot": "B8",
+    "source_frame": 1247,
+    "source_seconds": 20.783333333333335,
+    "file": "B8_20.78333.png"
+  },
+  {
+    "shot": "B8",
+    "source_frame": 1264,
+    "source_seconds": 21.066666666666666,
+    "file": "B8_21.06667.png"
+  },
+  {
+    "shot": "C1",
+    "source_frame": 1265,
+    "source_seconds": 21.083333333333332,
+    "file": "C1_21.08333.png"
+  },
+  {
+    "shot": "C1",
+    "source_frame": 1295,
+    "source_seconds": 21.583333333333332,
+    "file": "C1_21.58333.png"
+  },
+  {
+    "shot": "C1",
+    "source_frame": 1325,
+    "source_seconds": 22.083333333333332,
+    "file": "C1_22.08333.png"
+  },
+  {
+    "shot": "C1",
+    "source_frame": 1355,
+    "source_seconds": 22.583333333333332,
+    "file": "C1_22.58333.png"
+  },
+  {
+    "shot": "C1",
+    "source_frame": 1379,
+    "source_seconds": 22.983333333333334,
+    "file": "C1_22.98333.png"
+  },
+  {
+    "shot": "C2",
+    "source_frame": 1380,
+    "source_seconds": 23.0,
+    "file": "C2_23.00000.png"
+  },
+  {
+    "shot": "C2",
+    "source_frame": 1410,
+    "source_seconds": 23.5,
+    "file": "C2_23.50000.png"
+  },
+  {
+    "shot": "C2",
+    "source_frame": 1440,
+    "source_seconds": 24.0,
+    "file": "C2_24.00000.png"
+  },
+  {
+    "shot": "C2",
+    "source_frame": 1470,
+    "source_seconds": 24.5,
+    "file": "C2_24.50000.png"
+  },
+  {
+    "shot": "C2",
+    "source_frame": 1500,
+    "source_seconds": 25.0,
+    "file": "C2_25.00000.png"
+  },
+  {
+    "shot": "C2",
+    "source_frame": 1530,
+    "source_seconds": 25.5,
+    "file": "C2_25.50000.png"
+  },
+  {
+    "shot": "C2",
+    "source_frame": 1537,
+    "source_seconds": 25.616666666666667,
+    "file": "C2_25.61667.png"
+  },
+  {
+    "shot": "C3",
+    "source_frame": 1538,
+    "source_seconds": 25.633333333333333,
+    "file": "C3_25.63333.png"
+  },
+  {
+    "shot": "C3",
+    "source_frame": 1568,
+    "source_seconds": 26.133333333333333,
+    "file": "C3_26.13333.png"
+  },
+  {
+    "shot": "C3",
+    "source_frame": 1598,
+    "source_seconds": 26.633333333333333,
+    "file": "C3_26.63333.png"
+  },
+  {
+    "shot": "C3",
+    "source_frame": 1628,
+    "source_seconds": 27.133333333333333,
+    "file": "C3_27.13333.png"
+  },
+  {
+    "shot": "C3",
+    "source_frame": 1631,
+    "source_seconds": 27.183333333333334,
+    "file": "C3_27.18333.png"
+  },
+  {
+    "shot": "C4",
+    "source_frame": 1632,
+    "source_seconds": 27.2,
+    "file": "C4_27.20000.png"
+  },
+  {
+    "shot": "C4",
+    "source_frame": 1662,
+    "source_seconds": 27.7,
+    "file": "C4_27.70000.png"
+  },
+  {
+    "shot": "C4",
+    "source_frame": 1692,
+    "source_seconds": 28.2,
+    "file": "C4_28.20000.png"
+  },
+  {
+    "shot": "C4",
+    "source_frame": 1722,
+    "source_seconds": 28.7,
+    "file": "C4_28.70000.png"
+  },
+  {
+    "shot": "C4",
+    "source_frame": 1735,
+    "source_seconds": 28.916666666666668,
+    "file": "C4_28.91667.png"
+  },
+  {
+    "shot": "D1",
+    "source_frame": 1736,
+    "source_seconds": 28.933333333333334,
+    "file": "D1_28.93333.png"
+  },
+  {
+    "shot": "D1",
+    "source_frame": 1766,
+    "source_seconds": 29.433333333333334,
+    "file": "D1_29.43333.png"
+  },
+  {
+    "shot": "D1",
+    "source_frame": 1796,
+    "source_seconds": 29.933333333333334,
+    "file": "D1_29.93333.png"
+  },
+  {
+    "shot": "D1",
+    "source_frame": 1826,
+    "source_seconds": 30.433333333333334,
+    "file": "D1_30.43333.png"
+  },
+  {
+    "shot": "D1",
+    "source_frame": 1828,
+    "source_seconds": 30.466666666666665,
+    "file": "D1_30.46667.png"
+  },
+  {
+    "shot": "D2",
+    "source_frame": 1937,
+    "source_seconds": 32.28333333333333,
+    "file": "D2_32.28333.png"
+  },
+  {
+    "shot": "D2",
+    "source_frame": 1967,
+    "source_seconds": 32.78333333333333,
+    "file": "D2_32.78333.png"
+  },
+  {
+    "shot": "D2",
+    "source_frame": 1997,
+    "source_seconds": 33.28333333333333,
+    "file": "D2_33.28333.png"
+  },
+  {
+    "shot": "D2",
+    "source_frame": 2003,
+    "source_seconds": 33.38333333333333,
+    "file": "D2_33.38333.png"
+  },
+  {
+    "shot": "D3",
+    "source_frame": 2145,
+    "source_seconds": 35.75,
+    "file": "D3_35.75000.png"
+  },
+  {
+    "shot": "D3",
+    "source_frame": 2175,
+    "source_seconds": 36.25,
+    "file": "D3_36.25000.png"
+  },
+  {
+    "shot": "D3",
+    "source_frame": 2181,
+    "source_seconds": 36.35,
+    "file": "D3_36.35000.png"
+  },
+  {
+    "shot": "D4",
+    "source_frame": 2182,
+    "source_seconds": 36.36666666666667,
+    "file": "D4_36.36667.png"
+  },
+  {
+    "shot": "D4",
+    "source_frame": 2212,
+    "source_seconds": 36.86666666666667,
+    "file": "D4_36.86667.png"
+  },
+  {
+    "shot": "D4",
+    "source_frame": 2233,
+    "source_seconds": 37.21666666666667,
+    "file": "D4_37.21667.png"
+  },
+  {
+    "shot": "D5",
+    "source_frame": 2234,
+    "source_seconds": 37.233333333333334,
+    "file": "D5_37.23333.png"
+  },
+  {
+    "shot": "D5",
+    "source_frame": 2264,
+    "source_seconds": 37.733333333333334,
+    "file": "D5_37.73333.png"
+  },
+  {
+    "shot": "D5",
+    "source_frame": 2277,
+    "source_seconds": 37.95,
+    "file": "D5_37.95000.png"
+  },
+  {
+    "shot": "D6",
+    "source_frame": 2278,
+    "source_seconds": 37.96666666666667,
+    "file": "D6_37.96667.png"
+  },
+  {
+    "shot": "D6",
+    "source_frame": 2308,
+    "source_seconds": 38.46666666666667,
+    "file": "D6_38.46667.png"
+  },
+  {
+    "shot": "D6",
+    "source_frame": 2327,
+    "source_seconds": 38.78333333333333,
+    "file": "D6_38.78333.png"
+  },
+  {
+    "shot": "D7",
+    "source_frame": 2328,
+    "source_seconds": 38.8,
+    "file": "D7_38.80000.png"
+  },
+  {
+    "shot": "D7",
+    "source_frame": 2358,
+    "source_seconds": 39.3,
+    "file": "D7_39.30000.png"
+  },
+  {
+    "shot": "D7",
+    "source_frame": 2368,
+    "source_seconds": 39.46666666666667,
+    "file": "D7_39.46667.png"
+  },
+  {
+    "shot": "D8",
+    "source_frame": 2369,
+    "source_seconds": 39.483333333333334,
+    "file": "D8_39.48333.png"
+  },
+  {
+    "shot": "D8",
+    "source_frame": 2399,
+    "source_seconds": 39.983333333333334,
+    "file": "D8_39.98333.png"
+  },
+  {
+    "shot": "D8",
+    "source_frame": 2406,
+    "source_seconds": 40.1,
+    "file": "D8_40.10000.png"
+  },
+  {
+    "shot": "D9",
+    "source_frame": 2407,
+    "source_seconds": 40.11666666666667,
+    "file": "D9_40.11667.png"
+  },
+  {
+    "shot": "D9",
+    "source_frame": 2437,
+    "source_seconds": 40.61666666666667,
+    "file": "D9_40.61667.png"
+  },
+  {
+    "shot": "D9",
+    "source_frame": 2467,
+    "source_seconds": 41.11666666666667,
+    "file": "D9_41.11667.png"
+  },
+  {
+    "shot": "D9",
+    "source_frame": 2479,
+    "source_seconds": 41.31666666666667,
+    "file": "D9_41.31667.png"
+  },
+  {
+    "shot": "D10",
+    "source_frame": 2679,
+    "source_seconds": 44.65,
+    "file": "D10_44.65000.png"
+  },
+  {
+    "shot": "D10",
+    "source_frame": 2709,
+    "source_seconds": 45.15,
+    "file": "D10_45.15000.png"
+  },
+  {
+    "shot": "D10",
+    "source_frame": 2739,
+    "source_seconds": 45.65,
+    "file": "D10_45.65000.png"
+  },
+  {
+    "shot": "D10",
+    "source_frame": 2747,
+    "source_seconds": 45.78333333333333,
+    "file": "D10_45.78333.png"
+  },
+  {
+    "shot": "E1",
+    "source_frame": 3178,
+    "source_seconds": 52.96666666666667,
+    "file": "E1_52.96667.png"
+  },
+  {
+    "shot": "E1",
+    "source_frame": 3208,
+    "source_seconds": 53.46666666666667,
+    "file": "E1_53.46667.png"
+  },
+  {
+    "shot": "E1",
+    "source_frame": 3238,
+    "source_seconds": 53.96666666666667,
+    "file": "E1_53.96667.png"
+  },
+  {
+    "shot": "E1",
+    "source_frame": 3268,
+    "source_seconds": 54.46666666666667,
+    "file": "E1_54.46667.png"
+  },
+  {
+    "shot": "E1",
+    "source_frame": 3288,
+    "source_seconds": 54.8,
+    "file": "E1_54.80000.png"
+  },
+  {
+    "shot": "E2",
+    "source_frame": 3178,
+    "source_seconds": 52.96666666666667,
+    "file": "E2_52.96667.png"
+  },
+  {
+    "shot": "E2",
+    "source_frame": 3208,
+    "source_seconds": 53.46666666666667,
+    "file": "E2_53.46667.png"
+  },
+  {
+    "shot": "E2",
+    "source_frame": 3238,
+    "source_seconds": 53.96666666666667,
+    "file": "E2_53.96667.png"
+  },
+  {
+    "shot": "E2",
+    "source_frame": 3268,
+    "source_seconds": 54.46666666666667,
+    "file": "E2_54.46667.png"
+  },
+  {
+    "shot": "E2",
+    "source_frame": 3288,
+    "source_seconds": 54.8,
+    "file": "E2_54.80000.png"
+  },
+  {
+    "shot": "E3",
+    "source_frame": 3289,
+    "source_seconds": 54.81666666666667,
+    "file": "E3_54.81667.png"
+  },
+  {
+    "shot": "E3",
+    "source_frame": 3319,
+    "source_seconds": 55.31666666666667,
+    "file": "E3_55.31667.png"
+  },
+  {
+    "shot": "E3",
+    "source_frame": 3349,
+    "source_seconds": 55.81666666666667,
+    "file": "E3_55.81667.png"
+  },
+  {
+    "shot": "E3",
+    "source_frame": 3379,
+    "source_seconds": 56.31666666666667,
+    "file": "E3_56.31667.png"
+  },
+  {
+    "shot": "E3",
+    "source_frame": 3409,
+    "source_seconds": 56.81666666666667,
+    "file": "E3_56.81667.png"
+  },
+  {
+    "shot": "E3",
+    "source_frame": 3421,
+    "source_seconds": 57.016666666666666,
+    "file": "E3_57.01667.png"
+  },
+  {
+    "shot": "E4",
+    "source_frame": 3461,
+    "source_seconds": 57.68333333333333,
+    "file": "E4_57.68333.png"
+  },
+  {
+    "shot": "E4",
+    "source_frame": 3491,
+    "source_seconds": 58.18333333333333,
+    "file": "E4_58.18333.png"
+  },
+  {
+    "shot": "E4",
+    "source_frame": 3521,
+    "source_seconds": 58.68333333333333,
+    "file": "E4_58.68333.png"
+  },
+  {
+    "shot": "E4",
+    "source_frame": 3551,
+    "source_seconds": 59.18333333333333,
+    "file": "E4_59.18333.png"
+  },
+  {
+    "shot": "E4",
+    "source_frame": 3581,
+    "source_seconds": 59.68333333333333,
+    "file": "E4_59.68333.png"
+  },
+  {
+    "shot": "E4",
+    "source_frame": 3611,
+    "source_seconds": 60.18333333333333,
+    "file": "E4_60.18333.png"
+  },
+  {
+    "shot": "E4",
+    "source_frame": 3641,
+    "source_seconds": 60.68333333333333,
+    "file": "E4_60.68333.png"
+  },
+  {
+    "shot": "E4",
+    "source_frame": 3667,
+    "source_seconds": 61.11666666666667,
+    "file": "E4_61.11667.png"
+  }
+]

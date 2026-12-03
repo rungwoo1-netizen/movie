@@ -1,0 +1,2256 @@
+{
+  "part": "E",
+  "points": [
+    {
+      "shot": "E1",
+      "source": 52.966667,
+      "frame": 1,
+      "point": "산능선2_원본추적",
+      "source_xy": [
+        328.0,
+        365.0
+      ],
+      "model_xy": [
+        328.0,
+        365.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E1",
+      "source": 52.966667,
+      "frame": 1,
+      "point": "산능선5_원본추적",
+      "source_xy": [
+        765.0,
+        404.0
+      ],
+      "model_xy": [
+        765.0,
+        404.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E1",
+      "source": 52.966667,
+      "frame": 1,
+      "point": "hero_머리위",
+      "source_xy": [
+        536.0,
+        586.0
+      ],
+      "model_xy": [
+        536.0,
+        586.0
+      ],
+      "raster_xy": [
+        535.5,
+        586.0
+      ],
+      "error_px": 0.5,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E1",
+      "source": 52.966667,
+      "frame": 1,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        536.0,
+        655.0
+      ],
+      "model_xy": [
+        536.0,
+        655.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E1",
+      "source": 52.966667,
+      "frame": 1,
+      "point": "산능선2",
+      "source_xy": [
+        328.0,
+        365.0
+      ],
+      "model_xy": [
+        328.0,
+        365.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E1",
+      "source": 52.966667,
+      "frame": 1,
+      "point": "산능선5",
+      "source_xy": [
+        765.0,
+        404.0
+      ],
+      "model_xy": [
+        765.0,
+        404.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E1",
+      "source": 53.466667,
+      "frame": 12,
+      "point": "산능선2_원본추적",
+      "source_xy": [
+        308.0,
+        408.0
+      ],
+      "model_xy": [
+        328.0,
+        365.0
+      ],
+      "raster_xy": null,
+      "error_px": 47.42,
+      "status": "추적 근거 약함 / 어긋남"
+    },
+    {
+      "shot": "E1",
+      "source": 53.466667,
+      "frame": 12,
+      "point": "산능선5_원본추적",
+      "source_xy": [
+        764.0,
+        404.0
+      ],
+      "model_xy": [
+        765.0,
+        404.0
+      ],
+      "raster_xy": null,
+      "error_px": 1.0,
+      "status": "추적 근거 약함"
+    },
+    {
+      "shot": "E1",
+      "source": 53.466667,
+      "frame": 12,
+      "point": "hero_머리위",
+      "source_xy": [
+        546.0,
+        585.0
+      ],
+      "model_xy": [
+        546.0,
+        585.0
+      ],
+      "raster_xy": [
+        545.5,
+        585.0
+      ],
+      "error_px": 0.5,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E1",
+      "source": 53.466667,
+      "frame": 12,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        546.0,
+        655.0
+      ],
+      "model_xy": [
+        546.0,
+        655.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E1",
+      "source": 53.966667,
+      "frame": 23,
+      "point": "산능선2_원본추적",
+      "source_xy": [
+        312.0,
+        408.0
+      ],
+      "model_xy": [
+        328.0,
+        365.0
+      ],
+      "raster_xy": null,
+      "error_px": 45.88,
+      "status": "추적 근거 약함 / 어긋남"
+    },
+    {
+      "shot": "E1",
+      "source": 53.966667,
+      "frame": 23,
+      "point": "산능선5_원본추적",
+      "source_xy": [
+        760.0,
+        404.0
+      ],
+      "model_xy": [
+        765.0,
+        404.0
+      ],
+      "raster_xy": null,
+      "error_px": 5.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E1",
+      "source": 53.966667,
+      "frame": 23,
+      "point": "hero_머리위",
+      "source_xy": [
+        556.0,
+        584.0
+      ],
+      "model_xy": [
+        556.0,
+        584.0
+      ],
+      "raster_xy": [
+        555.0,
+        584.0
+      ],
+      "error_px": 1.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E1",
+      "source": 53.966667,
+      "frame": 23,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        556.0,
+        655.0
+      ],
+      "model_xy": [
+        556.0,
+        655.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E1",
+      "source": 54.466667,
+      "frame": 35,
+      "point": "산능선2_원본추적",
+      "source_xy": [
+        336.0,
+        364.0
+      ],
+      "model_xy": [
+        328.0,
+        365.0
+      ],
+      "raster_xy": null,
+      "error_px": 8.06,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E1",
+      "source": 54.466667,
+      "frame": 35,
+      "point": "산능선5_원본추적",
+      "source_xy": [
+        760.0,
+        404.0
+      ],
+      "model_xy": [
+        765.0,
+        404.0
+      ],
+      "raster_xy": null,
+      "error_px": 5.0,
+      "status": "추적 근거 약함"
+    },
+    {
+      "shot": "E1",
+      "source": 54.466667,
+      "frame": 35,
+      "point": "hero_머리위",
+      "source_xy": [
+        566.0,
+        584.0
+      ],
+      "model_xy": [
+        566.0,
+        584.0
+      ],
+      "raster_xy": [
+        565.0,
+        584.0
+      ],
+      "error_px": 1.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E1",
+      "source": 54.466667,
+      "frame": 35,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        566.0,
+        655.0
+      ],
+      "model_xy": [
+        566.0,
+        655.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E1",
+      "source": 54.8,
+      "frame": 42,
+      "point": "산능선2_원본추적",
+      "source_xy": [
+        332.0,
+        404.0
+      ],
+      "model_xy": [
+        328.0,
+        365.0
+      ],
+      "raster_xy": null,
+      "error_px": 39.2,
+      "status": "추적 근거 약함 / 어긋남"
+    },
+    {
+      "shot": "E1",
+      "source": 54.8,
+      "frame": 42,
+      "point": "산능선5_원본추적",
+      "source_xy": [
+        760.0,
+        404.0
+      ],
+      "model_xy": [
+        765.0,
+        404.0
+      ],
+      "raster_xy": null,
+      "error_px": 5.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E1",
+      "source": 54.8,
+      "frame": 42,
+      "point": "hero_머리위",
+      "source_xy": [
+        568.0,
+        584.0
+      ],
+      "model_xy": [
+        568.0,
+        584.0
+      ],
+      "raster_xy": [
+        567.0,
+        584.0
+      ],
+      "error_px": 1.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E1",
+      "source": 54.8,
+      "frame": 42,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        568.0,
+        655.0
+      ],
+      "model_xy": [
+        568.0,
+        655.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E2",
+      "source": 52.966667,
+      "frame": 43,
+      "point": "hero_머리위",
+      "source_xy": [
+        390.0,
+        122.0
+      ],
+      "model_xy": [
+        390.0,
+        122.0
+      ],
+      "raster_xy": [
+        389.0,
+        122.0
+      ],
+      "error_px": 1.0,
+      "status": "새 장면: 원본 대응점 없음"
+    },
+    {
+      "shot": "E2",
+      "source": 52.966667,
+      "frame": 43,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        390.0,
+        466.0
+      ],
+      "model_xy": [
+        390.0,
+        466.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "새 장면: 원본 대응점 없음"
+    },
+    {
+      "shot": "E2",
+      "source": 52.966667,
+      "frame": 43,
+      "point": "gift_외곽중심",
+      "source_xy": [
+        617.0,
+        358.0
+      ],
+      "model_xy": [
+        617.0,
+        358.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "새 장면: 원본 대응점 없음"
+    },
+    {
+      "shot": "E2",
+      "source": 52.966667,
+      "frame": 43,
+      "point": "gift_폭",
+      "source_xy": [
+        165
+      ],
+      "model_xy": [
+        165.07
+      ],
+      "raster_xy": null,
+      "error_px": 0.07,
+      "status": "새 장면: 원본 대응점 없음"
+    },
+    {
+      "shot": "E2",
+      "source": 52.966667,
+      "frame": 43,
+      "point": "gift_높이",
+      "source_xy": [
+        125
+      ],
+      "model_xy": [
+        125.01
+      ],
+      "raster_xy": null,
+      "error_px": 0.01,
+      "status": "새 장면: 원본 대응점 없음"
+    },
+    {
+      "shot": "E2",
+      "source": 52.966667,
+      "frame": 43,
+      "point": "산능선2",
+      "source_xy": [
+        480.0,
+        261.0
+      ],
+      "model_xy": [
+        480.0,
+        261.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "새 장면: 원본 대응점 없음"
+    },
+    {
+      "shot": "E2",
+      "source": 52.966667,
+      "frame": 43,
+      "point": "산능선5",
+      "source_xy": [
+        1280.0,
+        320.0
+      ],
+      "model_xy": [
+        1280.0,
+        320.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "새 장면: 원본 대응점 없음"
+    },
+    {
+      "shot": "E2",
+      "source": 53.466667,
+      "frame": 51,
+      "point": "hero_머리위",
+      "source_xy": [
+        390.0,
+        122.0
+      ],
+      "model_xy": [
+        390.0,
+        122.0
+      ],
+      "raster_xy": [
+        389.0,
+        122.0
+      ],
+      "error_px": 1.0,
+      "status": "새 장면: 원본 대응점 없음"
+    },
+    {
+      "shot": "E2",
+      "source": 53.466667,
+      "frame": 51,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        390.0,
+        466.0
+      ],
+      "model_xy": [
+        390.0,
+        466.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "새 장면: 원본 대응점 없음"
+    },
+    {
+      "shot": "E2",
+      "source": 53.466667,
+      "frame": 51,
+      "point": "gift_외곽중심",
+      "source_xy": [
+        694.0,
+        462.0
+      ],
+      "model_xy": [
+        694.0,
+        462.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "새 장면: 원본 대응점 없음"
+    },
+    {
+      "shot": "E2",
+      "source": 53.466667,
+      "frame": 51,
+      "point": "gift_폭",
+      "source_xy": [
+        165
+      ],
+      "model_xy": [
+        165.07
+      ],
+      "raster_xy": null,
+      "error_px": 0.07,
+      "status": "새 장면: 원본 대응점 없음"
+    },
+    {
+      "shot": "E2",
+      "source": 53.466667,
+      "frame": 51,
+      "point": "gift_높이",
+      "source_xy": [
+        125
+      ],
+      "model_xy": [
+        125.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "새 장면: 원본 대응점 없음"
+    },
+    {
+      "shot": "E2",
+      "source": 53.966667,
+      "frame": 59,
+      "point": "hero_머리위",
+      "source_xy": [
+        390.0,
+        122.0
+      ],
+      "model_xy": [
+        390.0,
+        122.0
+      ],
+      "raster_xy": [
+        389.0,
+        122.0
+      ],
+      "error_px": 1.0,
+      "status": "새 장면: 원본 대응점 없음"
+    },
+    {
+      "shot": "E2",
+      "source": 53.966667,
+      "frame": 59,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        390.0,
+        466.0
+      ],
+      "model_xy": [
+        390.0,
+        466.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "새 장면: 원본 대응점 없음"
+    },
+    {
+      "shot": "E2",
+      "source": 53.966667,
+      "frame": 59,
+      "point": "gift_외곽중심",
+      "source_xy": [
+        723.0,
+        514.0
+      ],
+      "model_xy": [
+        723.0,
+        514.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "새 장면: 원본 대응점 없음"
+    },
+    {
+      "shot": "E2",
+      "source": 53.966667,
+      "frame": 59,
+      "point": "gift_폭",
+      "source_xy": [
+        165
+      ],
+      "model_xy": [
+        165.07
+      ],
+      "raster_xy": null,
+      "error_px": 0.07,
+      "status": "새 장면: 원본 대응점 없음"
+    },
+    {
+      "shot": "E2",
+      "source": 53.966667,
+      "frame": 59,
+      "point": "gift_높이",
+      "source_xy": [
+        125
+      ],
+      "model_xy": [
+        125.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "새 장면: 원본 대응점 없음"
+    },
+    {
+      "shot": "E2",
+      "source": 54.466667,
+      "frame": 67,
+      "point": "hero_머리위",
+      "source_xy": [
+        390.0,
+        122.0
+      ],
+      "model_xy": [
+        390.0,
+        122.0
+      ],
+      "raster_xy": [
+        389.0,
+        122.0
+      ],
+      "error_px": 1.0,
+      "status": "새 장면: 원본 대응점 없음"
+    },
+    {
+      "shot": "E2",
+      "source": 54.466667,
+      "frame": 67,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        390.0,
+        466.0
+      ],
+      "model_xy": [
+        390.0,
+        466.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "새 장면: 원본 대응점 없음"
+    },
+    {
+      "shot": "E2",
+      "source": 54.466667,
+      "frame": 67,
+      "point": "gift_외곽중심",
+      "source_xy": [
+        723.0,
+        514.0
+      ],
+      "model_xy": [
+        723.0,
+        514.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "새 장면: 원본 대응점 없음"
+    },
+    {
+      "shot": "E2",
+      "source": 54.466667,
+      "frame": 67,
+      "point": "gift_폭",
+      "source_xy": [
+        165
+      ],
+      "model_xy": [
+        165.07
+      ],
+      "raster_xy": null,
+      "error_px": 0.07,
+      "status": "새 장면: 원본 대응점 없음"
+    },
+    {
+      "shot": "E2",
+      "source": 54.466667,
+      "frame": 67,
+      "point": "gift_높이",
+      "source_xy": [
+        125
+      ],
+      "model_xy": [
+        125.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "새 장면: 원본 대응점 없음"
+    },
+    {
+      "shot": "E2",
+      "source": 54.8,
+      "frame": 72,
+      "point": "hero_머리위",
+      "source_xy": [
+        390.0,
+        122.0
+      ],
+      "model_xy": [
+        390.0,
+        122.0
+      ],
+      "raster_xy": [
+        389.0,
+        122.0
+      ],
+      "error_px": 1.0,
+      "status": "새 장면: 원본 대응점 없음"
+    },
+    {
+      "shot": "E2",
+      "source": 54.8,
+      "frame": 72,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        390.0,
+        466.0
+      ],
+      "model_xy": [
+        390.0,
+        466.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "새 장면: 원본 대응점 없음"
+    },
+    {
+      "shot": "E2",
+      "source": 54.8,
+      "frame": 72,
+      "point": "gift_외곽중심",
+      "source_xy": [
+        723.0,
+        514.0
+      ],
+      "model_xy": [
+        723.0,
+        514.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "새 장면: 원본 대응점 없음"
+    },
+    {
+      "shot": "E2",
+      "source": 54.8,
+      "frame": 72,
+      "point": "gift_폭",
+      "source_xy": [
+        165
+      ],
+      "model_xy": [
+        165.07
+      ],
+      "raster_xy": null,
+      "error_px": 0.07,
+      "status": "새 장면: 원본 대응점 없음"
+    },
+    {
+      "shot": "E2",
+      "source": 54.8,
+      "frame": 72,
+      "point": "gift_높이",
+      "source_xy": [
+        125
+      ],
+      "model_xy": [
+        125.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "새 장면: 원본 대응점 없음"
+    },
+    {
+      "shot": "E3",
+      "source": 54.816667,
+      "frame": 73,
+      "point": "hero_머리위",
+      "source_xy": [
+        655.0,
+        225.0
+      ],
+      "model_xy": [
+        655.0,
+        224.99
+      ],
+      "raster_xy": [
+        655.0,
+        225.0
+      ],
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E3",
+      "source": 54.816667,
+      "frame": 73,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        655.0,
+        375.0
+      ],
+      "model_xy": [
+        655.0,
+        374.99
+      ],
+      "raster_xy": null,
+      "error_px": 0.01,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E3",
+      "source": 55.316667,
+      "frame": 85,
+      "point": "hero_머리위",
+      "source_xy": [
+        655.0,
+        219.0
+      ],
+      "model_xy": [
+        655.0,
+        218.99
+      ],
+      "raster_xy": [
+        655.0,
+        219.0
+      ],
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E3",
+      "source": 55.316667,
+      "frame": 85,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        655.0,
+        370.0
+      ],
+      "model_xy": [
+        655.0,
+        370.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E3",
+      "source": 55.816667,
+      "frame": 97,
+      "point": "hero_머리위",
+      "source_xy": [
+        653.0,
+        216.0
+      ],
+      "model_xy": [
+        653.0,
+        216.0
+      ],
+      "raster_xy": [
+        653.0,
+        216.0
+      ],
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E3",
+      "source": 55.816667,
+      "frame": 97,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        653.0,
+        368.0
+      ],
+      "model_xy": [
+        653.0,
+        368.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E3",
+      "source": 56.316667,
+      "frame": 109,
+      "point": "hero_머리위",
+      "source_xy": [
+        649.0,
+        214.0
+      ],
+      "model_xy": [
+        649.0,
+        213.99
+      ],
+      "raster_xy": [
+        649.0,
+        214.0
+      ],
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E3",
+      "source": 56.316667,
+      "frame": 109,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        649.0,
+        365.0
+      ],
+      "model_xy": [
+        649.0,
+        365.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E3",
+      "source": 56.816667,
+      "frame": 121,
+      "point": "hero_머리위",
+      "source_xy": [
+        649.0,
+        214.0
+      ],
+      "model_xy": [
+        649.0,
+        214.0
+      ],
+      "raster_xy": [
+        649.0,
+        214.0
+      ],
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E3",
+      "source": 56.816667,
+      "frame": 121,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        649.0,
+        365.0
+      ],
+      "model_xy": [
+        649.0,
+        365.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E3",
+      "source": 57.016667,
+      "frame": 125,
+      "point": "hero_머리위",
+      "source_xy": [
+        646.0,
+        213.0
+      ],
+      "model_xy": [
+        646.0,
+        212.99
+      ],
+      "raster_xy": [
+        646.0,
+        213.0
+      ],
+      "error_px": 0.0,
+      "status": "30px 이내"
+    },
+    {
+      "shot": "E3",
+      "source": 57.016667,
+      "frame": 125,
+      "point": "hero_몸통중심",
+      "source_xy": [
+        646.0,
+        364.0
+      ],
+      "model_xy": [
+        646.0,
+        364.0
+      ],
+      "raster_xy": null,
+      "error_px": 0.0,
+      "status": "30px 이내"
+    }
+  ],
+  "checks": [
+    {
+      "item": "E1 hero 키(m)",
+      "expected": 1.68,
+      "actual": 1.68,
+      "pass": true
+    },
+    {
+      "item": "E1 hero 몸통·머리 색",
+      "expected": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "actual": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "E1 hero 지정 색 계열",
+      "expected": "hero",
+      "actual": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "E1 hero 구성",
+      "expected": "몸통1+머리1+점눈2+직선입1",
+      "actual": 5,
+      "pass": true
+    },
+    {
+      "item": "E1 f1 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "E1 f12 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "E1 f23 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "E1 f35 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "E1 f42 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "E1 f1 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "E1 f1 컷별 그림자 방향",
+      "expected": [
+        -0.8886528015136719,
+        0.41818952560424805,
+        0.18818539381027222
+      ],
+      "actual": [
+        -0.8886528015136719,
+        0.41818952560424805,
+        0.18818539381027222
+      ],
+      "pass": true
+    },
+    {
+      "item": "E1 f1 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "E1 f21 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "E1 f21 컷별 그림자 방향",
+      "expected": [
+        -0.8886528015136719,
+        0.41818952560424805,
+        0.18818539381027222
+      ],
+      "actual": [
+        -0.8886528015136719,
+        0.41818952560424805,
+        0.18818539381027222
+      ],
+      "pass": true
+    },
+    {
+      "item": "E1 f21 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "E1 f42 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "E1 f42 컷별 그림자 방향",
+      "expected": [
+        -0.8886528015136719,
+        0.41818952560424805,
+        0.18818539381027222
+      ],
+      "actual": [
+        -0.8886528015136719,
+        0.41818952560424805,
+        0.18818539381027222
+      ],
+      "pass": true
+    },
+    {
+      "item": "E1 f42 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "E2 hero 키(m)",
+      "expected": 1.68,
+      "actual": 1.68,
+      "pass": true
+    },
+    {
+      "item": "E2 hero 몸통·머리 색",
+      "expected": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "actual": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "E2 hero 지정 색 계열",
+      "expected": "hero",
+      "actual": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "E2 hero 구성",
+      "expected": "몸통1+머리1+점눈2+직선입1",
+      "actual": 5,
+      "pass": true
+    },
+    {
+      "item": "E2 f43 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "E2 f51 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "E2 f59 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "E2 f67 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "E2 f72 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "E2 f43 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "E2 f43 컷별 그림자 방향",
+      "expected": [
+        -0.8886528611183167,
+        0.4355694055557251,
+        0.14344172179698944
+      ],
+      "actual": [
+        -0.8886528611183167,
+        0.4355694055557251,
+        0.14344172179698944
+      ],
+      "pass": true
+    },
+    {
+      "item": "E2 f43 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "E2 f57 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "E2 f57 컷별 그림자 방향",
+      "expected": [
+        -0.8886528611183167,
+        0.4355694055557251,
+        0.14344172179698944
+      ],
+      "actual": [
+        -0.8886528611183167,
+        0.4355694055557251,
+        0.14344172179698944
+      ],
+      "pass": true
+    },
+    {
+      "item": "E2 f57 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "E2 f72 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "E2 f72 컷별 그림자 방향",
+      "expected": [
+        -0.8886528611183167,
+        0.4355694055557251,
+        0.14344172179698944
+      ],
+      "actual": [
+        -0.8886528611183167,
+        0.4355694055557251,
+        0.14344172179698944
+      ],
+      "pass": true
+    },
+    {
+      "item": "E2 f72 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "E3 hero 키(m)",
+      "expected": 1.68,
+      "actual": 1.68,
+      "pass": true
+    },
+    {
+      "item": "E3 hero 몸통·머리 색",
+      "expected": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "actual": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "E3 hero 지정 색 계열",
+      "expected": "hero",
+      "actual": [
+        0.800000011920929,
+        0.03500000014901161,
+        0.02500000037252903,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "E3 hero 구성",
+      "expected": "몸통1+머리1+점눈2+직선입1",
+      "actual": 5,
+      "pass": true
+    },
+    {
+      "item": "E3 f73 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "E3 f85 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "E3 f97 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "E3 f109 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "E3 f121 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "E3 f125 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "E3 f73 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "E3 f73 컷별 그림자 방향",
+      "expected": [
+        0.5563486218452454,
+        0.43406420946121216,
+        0.7085651159286499
+      ],
+      "actual": [
+        0.5563486218452454,
+        0.43406420946121216,
+        0.7085651159286499
+      ],
+      "pass": true
+    },
+    {
+      "item": "E3 f73 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "E3 썰매",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "E3 스키",
+      "expected": 2,
+      "actual": 2,
+      "pass": true
+    },
+    {
+      "item": "E3 f99 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "E3 f99 컷별 그림자 방향",
+      "expected": [
+        0.5563486218452454,
+        0.43406420946121216,
+        0.7085651159286499
+      ],
+      "actual": [
+        0.5563486218452454,
+        0.43406420946121216,
+        0.7085651159286499
+      ],
+      "pass": true
+    },
+    {
+      "item": "E3 f99 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "E3 썰매",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "E3 스키",
+      "expected": 2,
+      "actual": 2,
+      "pass": true
+    },
+    {
+      "item": "E3 f125 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "E3 f125 컷별 그림자 방향",
+      "expected": [
+        0.5563486218452454,
+        0.43406420946121216,
+        0.7085651159286499
+      ],
+      "actual": [
+        0.5563486218452454,
+        0.43406420946121216,
+        0.7085651159286499
+      ],
+      "pass": true
+    },
+    {
+      "item": "E3 f125 hero 인물 스케일",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    {
+      "item": "E3 썰매",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "E3 스키",
+      "expected": 2,
+      "actual": 2,
+      "pass": true
+    },
+    {
+      "item": "E4 f126 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "E4 f138 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "E4 f150 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "E4 f162 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "E4 f174 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "E4 f186 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "E4 f198 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "E4 f208 반투명 원본 배경 한 장",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "item": "E4 f126 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "E4 f126 컷별 그림자 방향",
+      "expected": [
+        0.5563486218452454,
+        0.6847368478775024,
+        0.4707565903663635
+      ],
+      "actual": [
+        0.5563486218452454,
+        0.6847368478775024,
+        0.4707565903663635
+      ],
+      "pass": true
+    },
+    {
+      "item": "E4 f167 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "E4 f167 컷별 그림자 방향",
+      "expected": [
+        0.5563486218452454,
+        0.6847368478775024,
+        0.4707565903663635
+      ],
+      "actual": [
+        0.5563486218452454,
+        0.6847368478775024,
+        0.4707565903663635
+      ],
+      "pass": true
+    },
+    {
+      "item": "E4 f208 아이 수",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "item": "E4 f208 컷별 그림자 방향",
+      "expected": [
+        0.5563486218452454,
+        0.6847368478775024,
+        0.4707565903663635
+      ],
+      "actual": [
+        0.5563486218452454,
+        0.6847368478775024,
+        0.4707565903663635
+      ],
+      "pass": true
+    },
+    {
+      "item": "카메라 배경 모두 상대경로/외부 파일",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "item": "Workbench",
+      "expected": "BLENDER_WORKBENCH",
+      "actual": "BLENDER_WORKBENCH",
+      "pass": true
+    },
+    {
+      "item": "오브젝트 색",
+      "expected": "OBJECT",
+      "actual": "OBJECT",
+      "pass": true
+    },
+    {
+      "item": "그림자 켬",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "item": "최종 MP4 디코드",
+      "expected": {
+        "frames": 208,
+        "fps": 24.0,
+        "size": [
+          1280,
+          720
+        ]
+      },
+      "actual": {
+        "frames": 208,
+        "fps": 24.0,
+        "size": [
+          1280,
+          720
+        ]
+      },
+      "pass": true
+    },
+    {
+      "item": "H.264 avc1",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    }
+  ],
+  "cameras": [
+    {
+      "shot": "E1",
+      "frame": 1,
+      "source": 52.96666666666667,
+      "location": [
+        0.0,
+        0.0,
+        1.7
+      ],
+      "rotation_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 42.0
+    },
+    {
+      "shot": "E1",
+      "frame": 12,
+      "source": 53.46666666666667,
+      "location": [
+        0.0,
+        0.0,
+        1.7
+      ],
+      "rotation_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 42.0
+    },
+    {
+      "shot": "E1",
+      "frame": 23,
+      "source": 53.96666666666667,
+      "location": [
+        0.0,
+        0.0,
+        1.7
+      ],
+      "rotation_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 42.0
+    },
+    {
+      "shot": "E1",
+      "frame": 35,
+      "source": 54.46666666666667,
+      "location": [
+        0.0,
+        0.0,
+        1.7
+      ],
+      "rotation_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 42.0
+    },
+    {
+      "shot": "E1",
+      "frame": 42,
+      "source": 54.8,
+      "location": [
+        0.0,
+        0.0,
+        1.7
+      ],
+      "rotation_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 42.0
+    },
+    {
+      "shot": "E2",
+      "frame": 43,
+      "source": 52.96666666666667,
+      "location": [
+        0.0,
+        0.0,
+        1.65
+      ],
+      "rotation_deg": [
+        84.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 50.0
+    },
+    {
+      "shot": "E2",
+      "frame": 51,
+      "source": 53.46666666666667,
+      "location": [
+        0.0,
+        0.0,
+        1.65
+      ],
+      "rotation_deg": [
+        84.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 50.0
+    },
+    {
+      "shot": "E2",
+      "frame": 59,
+      "source": 53.96666666666667,
+      "location": [
+        0.0,
+        0.0,
+        1.65
+      ],
+      "rotation_deg": [
+        84.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 50.0
+    },
+    {
+      "shot": "E2",
+      "frame": 67,
+      "source": 54.46666666666667,
+      "location": [
+        0.0,
+        0.0,
+        1.65
+      ],
+      "rotation_deg": [
+        84.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 50.0
+    },
+    {
+      "shot": "E2",
+      "frame": 72,
+      "source": 54.8,
+      "location": [
+        0.0,
+        0.0,
+        1.65
+      ],
+      "rotation_deg": [
+        84.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 50.0
+    },
+    {
+      "shot": "E3",
+      "frame": 73,
+      "source": 54.81666666666667,
+      "location": [
+        0.0,
+        -0.0,
+        8.5
+      ],
+      "rotation_deg": [
+        24.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 40.0
+    },
+    {
+      "shot": "E3",
+      "frame": 85,
+      "source": 55.31666666666667,
+      "location": [
+        0.0,
+        -0.02308,
+        8.5
+      ],
+      "rotation_deg": [
+        24.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 40.0
+    },
+    {
+      "shot": "E3",
+      "frame": 97,
+      "source": 55.81666666666667,
+      "location": [
+        0.0,
+        -0.04615,
+        8.5
+      ],
+      "rotation_deg": [
+        24.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 40.0
+    },
+    {
+      "shot": "E3",
+      "frame": 109,
+      "source": 56.31666666666667,
+      "location": [
+        0.0,
+        -0.06923,
+        8.5
+      ],
+      "rotation_deg": [
+        24.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 40.0
+    },
+    {
+      "shot": "E3",
+      "frame": 121,
+      "source": 56.81666666666667,
+      "location": [
+        0.0,
+        -0.09231,
+        8.5
+      ],
+      "rotation_deg": [
+        24.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 40.0
+    },
+    {
+      "shot": "E3",
+      "frame": 125,
+      "source": 57.016666666666666,
+      "location": [
+        0.0,
+        -0.1,
+        8.5
+      ],
+      "rotation_deg": [
+        24.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 40.0
+    },
+    {
+      "shot": "E4",
+      "frame": 126,
+      "source": 57.68333333333333,
+      "location": [
+        0.0,
+        0.0,
+        14.0
+      ],
+      "rotation_deg": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 42.0
+    },
+    {
+      "shot": "E4",
+      "frame": 138,
+      "source": 58.18333333333333,
+      "location": [
+        0.0,
+        0.0,
+        14.0
+      ],
+      "rotation_deg": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 42.0
+    },
+    {
+      "shot": "E4",
+      "frame": 150,
+      "source": 58.68333333333333,
+      "location": [
+        0.0,
+        0.0,
+        14.0
+      ],
+      "rotation_deg": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 42.0
+    },
+    {
+      "shot": "E4",
+      "frame": 162,
+      "source": 59.18333333333333,
+      "location": [
+        0.0,
+        0.0,
+        14.0
+      ],
+      "rotation_deg": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 42.0
+    },
+    {
+      "shot": "E4",
+      "frame": 174,
+      "source": 59.68333333333333,
+      "location": [
+        0.0,
+        0.0,
+        14.0
+      ],
+      "rotation_deg": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 42.0
+    },
+    {
+      "shot": "E4",
+      "frame": 186,
+      "source": 60.18333333333333,
+      "location": [
+        0.0,
+        0.0,
+        14.0
+      ],
+      "rotation_deg": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 42.0
+    },
+    {
+      "shot": "E4",
+      "frame": 198,
+      "source": 60.68333333333333,
+      "location": [
+        0.0,
+        0.0,
+        14.0
+      ],
+      "rotation_deg": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 42.0
+    },
+    {
+      "shot": "E4",
+      "frame": 208,
+      "source": 61.11666666666667,
+      "location": [
+        0.0,
+        0.0,
+        14.0
+      ],
+      "rotation_deg": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 42.0
+    }
+  ],
+  "motion": [
+    {
+      "shot": "E2",
+      "object": "E2_gift",
+      "kind": "gift",
+      "changed_frames": [
+        43,
+        59
+      ],
+      "source_cut": [
+        52.96666666666667,
+        54.81666666666667
+      ]
+    }
+  ],
+  "comparison": [
+    {
+      "shot": "E1",
+      "pairs": [
+        [
+          3178,
+          1
+        ],
+        [
+          3233,
+          21
+        ],
+        [
+          3288,
+          42
+        ]
+      ]
+    },
+    {
+      "shot": "E2",
+      "pairs": [
+        [
+          3178,
+          43
+        ],
+        [
+          3230,
+          57
+        ],
+        [
+          3288,
+          72
+        ]
+      ]
+    },
+    {
+      "shot": "E3",
+      "pairs": [
+        [
+          3289,
+          73
+        ],
+        [
+          3354,
+          99
+        ],
+        [
+          3421,
+          125
+        ]
+      ]
+    },
+    {
+      "shot": "E4",
+      "pairs": [
+        [
+          3461,
+          126
+        ],
+        [
+          3564,
+          167
+        ],
+        [
+          3667,
+          208
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+A photorealistic 10-second scene of a winter holiday fashion film, set in a fictional Korean mountain village on a bright, snowy morning.
+
+Eight shots, with seven hard cuts between them. The uploaded reference video is a rough block previsualization: copy its camera position, height, angle, camera motion, framing, cut timing, the size, angle and screen position of the buildings, and the position, size and facing direction of the people and the props.
+
+The solid-coloured blocks only mark where a person stands and which way the face points; they are not clothing colours and not body shapes. The red block is the heroine; the yellow block is a little boy. Never show blocks, dot eyes, flat untextured shapes or the previz colours; turn everything into real places, people and objects.
+
+Heroine: A Korean woman in her late 20s, wearing black hair, a long camel hair coat, cream-colored top and bottom, cream-colored UGG boots, an ivory knit scarf, and ivory knit earmuffs.
+
+Little boy: a Korean boy about six years old with short straight black hair and full bangs, wearing a cream cable-knit beanie with a pom-pom, a long ivory knit scarf with fringed ends, a charcoal grey double-breasted wool pea coat with a half belt at the back, loose charcoal grey jogger pants with elastic cuffs, and cream sheepskin-lined lace-up boots with fluffy trim. The attached character sheet image shows this boy: use it only for his face, hair and outfit; ignore its white background and standing poses.
+
+Village: an imagined Korea. Snow-covered houses that blend traditional hanok details, such as curved grey tiled roofs with upturned eaves, dark wooden beams and paper lattice windows, into an alpine mountain village. Deep snow on the roofs, snowy peaks behind, low winter sun shining from behind, bright white snow with warm golden accents in the wood and the gift wrapping.
+
+Shot 1 (0-2.3s): locked-off close side view of the heroine in a village street: she rises into the frame from below, turning her face from profile toward the camera and looking up; the wall and drainpipe behind her stay still. Cut.
+Shot 2 (2.3-3.7s): high, deep wide view down a narrow snowy lane, the vanishing point in the centre, a projecting window on the left and a yellow wall on the right; the heroine is small at the bottom centre. Cut.
+Shot 3 (3.7-5.4s): eye-level medium shot: the heroine walks toward the camera down the lane, her face growing larger as the walls slide past behind her; near the end she turns her head to the side. Cut.
+Shot 4 (5.4-6.2s): close-up of the heroine's face; she smiles. Cut.
+Shot 5 (6.2-7.25s): wide view from inside a house through a window, the vertical and horizontal window bars in the foreground. Outside on the snowy path the heroine walks in from the left, and the little boy runs in from the right and stops in front of her; they face each other. Cut.
+Shot 6 (7.25-8.1s): close side view of the heroine; she lowers her head toward the boy and smiles. Cut.
+Shot 7 (8.1-8.8s): insert looking down at an angle over the snow: the heroine's hand passes a wrapped gift box with a ribbon into the boy's small hands; the box moves exactly as the box in the reference. Cut.
+Shot 8 (8.8-10s): close-up of the little boy at his eye level; he looks up to the left at the heroine and breaks into a smile; hold on his face to the end.
+
+No text, no logos, no brand names, no subtitles. Natural anatomy. Cinematic, 16:9.
